@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mentoría · Conectar Google</title>
+<style>body{font-family:system-ui,sans-serif;background:#F8F5EF;color:#222;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0}
+.c{max-width:360px;padding:24px;text-align:center}button,a.b{display:block;width:100%;box-sizing:border-box;padding:14px;margin-top:14px;border:0;border-radius:10px;background:#1F4D3A;color:#fff;font-size:16px;text-decoration:none}
+#m{margin-top:14px;font-size:14px}</style></head>
+<body><div class="c"><h2>Mentoría</h2><p>Conecta tu cuenta de Google para sincronizar tu progreso entre tus dispositivos.</p>
+<button id="go">Continuar con Google</button><div id="m"></div><div id="back"></div></div>
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js";
+import {getAuth,GoogleAuthProvider,signInWithPopup} from "https://www.gstatic.com/firebasejs/11.0.2/firebase-auth.js";
+const app=initializeApp({apiKey:"AIzaSyA0F6H3JEabTIK0LUwgk0AtvlA4MnVqiA4",authDomain:"key-stronghold-jlhpf.firebaseapp.com",projectId:"key-stronghold-jlhpf",appId:"1:438435262518:web:41f5efa2b4debf2500a897"});
+const auth=getAuth(app);const m=document.getElementById("m");
+document.getElementById("go").onclick=async()=>{
+ m.textContent="Abriendo Google…";
+ try{
+  const r=await signInWithPopup(auth,new GoogleAuthProvider());
+  const c=GoogleAuthProvider.credentialFromResult(r);
+  const u="com.mentoria.libros://auth?idToken="+encodeURIComponent(c.idToken||"")+"&accessToken="+encodeURIComponent(c.accessToken||"");
+  m.textContent="Listo ✅ Toca el botón para volver a la app.";
+  document.getElementById("back").innerHTML='<a class="b" href="'+u+'">Volver a Mentoría</a>';
+  document.getElementById("go").style.display="none";
+ }catch(e){m.textContent="Error: "+(e.code||e.message)}
+};
+</script></body></html>
