@@ -51,6 +51,11 @@ function detectFormat(data) {
   return 'manual';
 }
 
+const QUESTION_TYPE_SYNONYMS = {
+  application_case: 'case_application',
+  concept_discrimination: 'conceptual_discrimination',
+};
+
 function loadCourseEntry(fullPath, relativeFile, fallbackSlug) {
   const stat = fs.statSync(fullPath);
   const raw = fs.readFileSync(fullPath, 'utf8');
@@ -71,6 +76,20 @@ function loadCourseEntry(fullPath, relativeFile, fallbackSlug) {
     throw new Error(
       `Faltan campos obligatorios en catalog/${relativeFile}: ${missing.join(', ')}`,
     );
+  }
+
+  let modified = false;
+  if (Array.isArray(parsed?.assessments?.multipleChoice)) {
+    for (const q of parsed.assessments.multipleChoice) {
+      if (q && typeof q.questionType === 'string' && QUESTION_TYPE_SYNONYMS[q.questionType]) {
+        q.questionType = QUESTION_TYPE_SYNONYMS[q.questionType];
+        modified = true;
+      }
+    }
+  }
+  if (modified) {
+    fs.writeFileSync(fullPath, `${JSON.stringify(parsed, null, 2)}\n`, 'utf8');
+    console.log(`Auto-normalizado questionType en catalog/${relativeFile}.`);
   }
 
   const baseId =

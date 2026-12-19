@@ -44,6 +44,7 @@ Recibirás de Gemini el aviso con la carpeta del libro (`catalog/libros/<slug-de
      - `verificationStatus`: "supported" | "partially_supported" | "contradicted" | "unsupported" | "unverified"
      - `relationType`: "causa" | "refuerza" | "contrasta" | "requiere" | "aplica_a"
      - `difficulty`: "base" | "intermedio" | "avanzado"
+     - `questionType`: "case_application" | "conceptual_discrimination" | "recall"
      - `mindMap.nodes[].level`: 0, 1 o 2 (mínimo 3 nodos)
      - Todos los arrays obligatorios con al menos 1 elemento y JSON 100% válido (sin comas finales ni comentarios).
 
