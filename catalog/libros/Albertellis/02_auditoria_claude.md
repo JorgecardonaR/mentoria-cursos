@@ -1,0 +1,14 @@
+# Auditoría Claude — *Una nueva guía para una vida racional* (Ellis y Harper)
+
+Borrador auditado: `01_borrador_gemini.json`. Fuente cotejada: PDF completo del proyecto (OCR a 300 ppp, 348 páginas, numeración impresa).
+
+- **Citas (10/10 verificadas literalmente contra el PDF).** No se eliminó ninguna. Se corrigió la página de q9 (es p. 148, no 147-148), la puntuación de q10 («culpabilidad —o condena») y el contexto de q4, que es de Epicteto citado por los autores y no de Ellis.
+- **Límites críticos (4 → 5).** En lim1 se corrigió un error de hecho: el caso de Myra (pp. 184-185) es una ruptura sentimental, no un duelo, y Marlo está en pp. 99-100. También se añadió la afirmación del autor de que el cliente «dispone del privilegio de decidir dejar de vivir» (p. 100), con una advertencia de seguridad. Se agregó lim5 sobre la base de evidencia, con dos fuentes externas verificadas: David et al. (2018), d = 0,58, y Vîslă et al. (2016), r = 0,38, correlacional.
+- **Niveles de evidencia recalibrados.** cl1 pasó de `broad_empirical` a `case_and_experience`, porque el libro solo aporta casos. cl6 pasó de `broad_empirical` a `conceptual_framework`. cl4 y lim2 dejaron `limited_or_proprietary_study`, que estaba mal aplicado porque no hay estudio propietario.
+- **Anti-adivinanza (falla grave corregida).** En el borrador, la opción correcta era la más larga en 7 de 8 preguntas, y había distractores absurdos («el cerebro se aburre», «complejo edípico») y absolutos («nunca», «siempre», «prohíbe»). Se reescribieron las 10 preguntas. La correcta nunca es la más larga (queda 2.ª a 4.ª en longitud), correctIndex se reparte 3/2/3/2, no quedan absolutos, cada pregunta obliga a distinguir entre ideas cercanas y 6 de las 10 son casos aplicados a gestión y retail.
+- **Diagnóstico.** En 3 de las 4 preguntas la opción correcta era la más larga; se rebalancearon.
+- **Flashcards (14 → 18).** Se partieron las tarjetas no atómicas: fc3 tenía 2 pares de emociones y fc12 mezclaba creencia y distinción. Se quitó la pista del anverso de fc4 y se añadieron la Introspección núm. 1, el E-prime, el par ira/molestia y la distinción responsabilidad/condena.
+- **Cápsulas y plan de 14 días.** Se mantuvieron: las 7 cápsulas tienen whyItMattersToday, errores comunes y criterios observables, y el plan tiene hitos ANTES, DURANTE y DESPUÉS con métricas medibles. Se añadió una advertencia de urgencia clínica en la cápsula 1. En `source` se corrigió el nombre de archivo, que apuntaba al JSON y no al PDF, y los minutos de estudio pasaron de 105 a 120.
+- **Estado final.** JSON válido, enums y referencias cruzadas de IDs verificados por script. Limitación de alcance: el curso cubre del Prefacio al Cap. 13; los capítulos 14 a 23 (creencias irracionales 5 a 10) quedan excluidos y documentados en `excludedChapters`.
+
+Subir a GitHub en: catalog/libros/una-nueva-guia-para-una-vida-racional/curso_final.json (Mentoría lo descargará automáticamente).
