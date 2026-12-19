@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - 'catalog/libros/**'
       - 'catalog/cursos/**'
       - 'scripts/build-index.mjs'
       - '.github/workflows/update-catalog-index.yml'

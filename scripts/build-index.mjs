@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT_DIR = process.cwd();
+const LIBROS_DIR = path.join(ROOT_DIR, 'catalog', 'libros');
 const CURSOS_DIR = path.join(ROOT_DIR, 'catalog', 'cursos');
 const INDEX_PATH = path.join(ROOT_DIR, 'catalog', 'index.json');
 
@@ -38,10 +39,7 @@ function slugify(input) {
 }
 
 function detectFormat(data) {
-  const explicit =
-    data?.sourceMeta?.format ??
-    data?.source?.format ??
-    '';
+  const explicit = data?.sourceMeta?.format ?? data?.source?.format ?? '';
   const normalized = String(explicit).toLowerCase();
   if (['pdf', 'epub', 'txt', 'md', 'youtube'].includes(normalized)) {
     return normalized;
@@ -53,57 +51,86 @@ function detectFormat(data) {
   return 'manual';
 }
 
+function loadCourseEntry(fullPath, relativeFile, fallbackSlug) {
+  const stat = fs.statSync(fullPath);
+  const raw = fs.readFileSync(fullPath, 'utf8');
+
+  let parsed;
+  try {
+    parsed = JSON.parse(stripMarkdownFences(raw));
+  } catch (err) {
+    throw new Error(`JSON inválido en catalog/${relativeFile}: ${err.message}`);
+  }
+
+  if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+    throw new Error(`El archivo catalog/${relativeFile} debe contener un objeto JSON.`);
+  }
+
+  const missing = REQUIRED_KEYS.filter((key) => !(key in parsed));
+  if (missing.length > 0) {
+    throw new Error(
+      `Faltan campos obligatorios en catalog/${relativeFile}: ${missing.join(', ')}`,
+    );
+  }
+
+  const baseId =
+    typeof parsed.id === 'string' && parsed.id.trim().length >= 3
+      ? parsed.id.trim()
+      : slugify(fallbackSlug) || slugify(parsed.title);
+
+  const updatedAt =
+    typeof parsed.updatedAt === 'string' && parsed.updatedAt.trim()
+      ? parsed.updatedAt.trim()
+      : stat.mtime.toISOString();
+
+  return {
+    id: baseId,
+    file: relativeFile,
+    title: String(parsed.title).trim(),
+    author: String(parsed.author).trim(),
+    category: typeof parsed.category === 'string' ? parsed.category.trim() : 'General',
+    version: typeof parsed.version === 'string' ? parsed.version : '1',
+    updatedAt,
+    sourceFormat: detectFormat(parsed),
+  };
+}
+
 function main() {
+  fs.mkdirSync(LIBROS_DIR, { recursive: true });
   fs.mkdirSync(CURSOS_DIR, { recursive: true });
-  const files = fs
+
+  const courses = [];
+  const seenIds = new Set();
+
+  // 1. Primary layout: catalog/libros/<slug>/curso_final.json
+  //    (Strictly ignores 01_borrador_gemini.json and any other draft files)
+  const bookFolders = fs
+    .readdirSync(LIBROS_DIR, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory())
+    .map((entry) => entry.name)
+    .sort();
+
+  for (const slug of bookFolders) {
+    const finalPath = path.join(LIBROS_DIR, slug, 'curso_final.json');
+    if (!fs.existsSync(finalPath)) continue;
+    const entry = loadCourseEntry(finalPath, `libros/${slug}/curso_final.json`, slug);
+    courses.push(entry);
+    seenIds.add(entry.id);
+  }
+
+  // 2. Backwards-compatible fallback: catalog/cursos/*.json
+  const legacyFiles = fs
     .readdirSync(CURSOS_DIR)
     .filter((name) => name.toLowerCase().endsWith('.json'))
     .sort();
 
-  const courses = [];
-  for (const fileName of files) {
+  for (const fileName of legacyFiles) {
     const fullPath = path.join(CURSOS_DIR, fileName);
-    const stat = fs.statSync(fullPath);
-    const raw = fs.readFileSync(fullPath, 'utf8');
-
-    let parsed;
-    try {
-      parsed = JSON.parse(stripMarkdownFences(raw));
-    } catch (err) {
-      throw new Error(`JSON inválido en catalog/cursos/${fileName}: ${err.message}`);
-    }
-
-    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
-      throw new Error(`El archivo catalog/cursos/${fileName} debe contener un objeto JSON.`);
-    }
-
-    const missing = REQUIRED_KEYS.filter((key) => !(key in parsed));
-    if (missing.length > 0) {
-      throw new Error(
-        `Faltan campos obligatorios en catalog/cursos/${fileName}: ${missing.join(', ')}`,
-      );
-    }
-
-    const baseId =
-      typeof parsed.id === 'string' && parsed.id.trim().length >= 3
-        ? parsed.id.trim()
-        : slugify(parsed.title) || slugify(path.basename(fileName, '.json'));
-
-    const updatedAt =
-      typeof parsed.updatedAt === 'string' && parsed.updatedAt.trim()
-        ? parsed.updatedAt.trim()
-        : stat.mtime.toISOString();
-
-    courses.push({
-      id: baseId,
-      file: `cursos/${fileName}`,
-      title: String(parsed.title).trim(),
-      author: String(parsed.author).trim(),
-      category: typeof parsed.category === 'string' ? parsed.category.trim() : 'General',
-      version: typeof parsed.version === 'string' ? parsed.version : '1',
-      updatedAt,
-      sourceFormat: detectFormat(parsed),
-    });
+    const fallbackSlug = path.basename(fileName, '.json');
+    const entry = loadCourseEntry(fullPath, `cursos/${fileName}`, fallbackSlug);
+    if (seenIds.has(entry.id)) continue;
+    courses.push(entry);
+    seenIds.add(entry.id);
   }
 
   courses.sort((a, b) => (a.updatedAt < b.updatedAt ? 1 : -1));
@@ -124,7 +151,8 @@ function main() {
 
   const manifest = {
     version: 1,
-    updatedAt: courses.length > 0 ? courses[0].updatedAt : (prevUpdatedAt ?? new Date().toISOString()),
+    updatedAt:
+      courses.length > 0 ? courses[0].updatedAt : (prevUpdatedAt ?? new Date().toISOString()),
     courses,
   };
 

@@ -1,0 +1,5 @@
+# Estructura recomendada: una carpeta por cada libro o video-curso:
+# catalog/libros/<slug-del-libro>/
+#   ├── 01_borrador_gemini.json   (borrador de Gemini — la app lo ignora)
+#   ├── 02_auditoria_claude.md    (resumen de correcciones de Claude)
+#   └── curso_final.json          (versión final — GitHub la indexa y la app la descarga sola)

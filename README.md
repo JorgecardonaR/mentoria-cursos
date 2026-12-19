@@ -1,35 +1,27 @@
-# Mentoría Cursos — Catálogo Oficial (Fábrica Dual Gemini + Claude)
+# Mentoría Cursos — Catálogo Oficial (Camino A: Carpeta por Libro + Sincronización Automática)
 
-Repositorio dedicado de cursos y manuales verificados que consume automáticamente la app **Mentoría** (`JorgecardonaR/mentoria-libros`).
+Repositorio dedicado de cursos y manuales verificados (**Gemini → Claude**) que la app **Mentoría** (`JorgecardonaR/mentoria-libros`) **descarga y actualiza automáticamente**.
 
-## Flujo exacto (Cero créditos de Antigravity · Sin Render)
+## Estructura (1 carpeta por libro o video-curso)
 
 ```text
-[1. GEMINI]  Analiza video YouTube / PDF / EPUB  →  Borrador JSON
-      ↓
-[2. CLAUDE]  Audita, corrige y endurece rigor    →  Archivo FINAL <slug>.json
-      ↓
-[3. GITHUB]  Subes <slug>.json a catalog/cursos/ →  GitHub actualiza index.json SOLO
-      ↓
-[4. MENTORÍA] Tocas "Actualizar cursos"          →  Listo en tu Fold y Tab S10+
+catalog/libros/<slug-del-libro>/
+ ├── 01_borrador_gemini.json   ← Borrador de Gemini (la app lo ignora)
+ ├── 02_auditoria_claude.md    ← Resumen de auditoría y correcciones de Claude
+ └── curso_final.json          ← Versión final (GitHub la indexa y la app la descarga SOLA)
 ```
 
-### Paso 1 — Gemini (Generador)
-- Usa las instrucciones de [`prompts/01_GEMINI_GENERADOR.md`](prompts/01_GEMINI_GENERADOR.md) en [gemini.google.com](https://gemini.google.com) o [aistudio.google.com](https://aistudio.google.com).
-- Pega el enlace de YouTube (3–7h) o adjunta tu PDF/EPUB.
-- Copia el borrador JSON que te entrega Gemini.
+*(Los archivos sueltos en `catalog/cursos/*.json` siguen siendo compatibles como respaldo.)*
 
-### Paso 2 — Claude (Auditor Independiente y Editor Final)
-- Usa las instrucciones de [`prompts/02_CLAUDE_AUDITOR.md`](prompts/02_CLAUDE_AUDITOR.md) en **General → Instrucciones del proyecto** en tu Proyecto de Claude.
-- Pega el borrador de Gemini (y adjunta el PDF/EPUB si aplica).
-- Descarga el archivo final `<slug>.json`.
+## Flujo semi-automático (Cero créditos de Antigravity · Sin Render)
 
-### Paso 3 — Subir a GitHub (solo 1 archivo)
-1. Abre la carpeta [`catalog/cursos/`](catalog/cursos/) en este repositorio.
-2. Toca **Add file → Upload files** y sube tu `<slug>.json`.
-3. Toca **Commit changes**.
-4. **No edites `catalog/index.json`**: la GitHub Action [`update-catalog-index.yml`](.github/workflows/update-catalog-index.yml) lo reconstruye y valida sola en unos segundos.
-
-### Paso 4 — Sincronizar en Mentoría
-- Abre **Mentoría** en tu Galaxy Z Fold o Galaxy Tab S10+ y toca **Actualizar cursos**.
-- Si estás conectado con Google Firestore, tu progreso, Bóveda y notas S Pen se sincronizan automáticamente entre ambos dispositivos.
+1. **Gemini** ([`prompts/01_GEMINI_GENERADOR.md`](prompts/01_GEMINI_GENERADOR.md)):
+   - Pegas el enlace de YouTube (3–7h) o subes el PDF/EPUB.
+   - Gemini crea el borrador `01_borrador_gemini.json` **y te entrega el aviso + instrucción exacta para Claude** con el nombre de la carpeta del libro.
+2. **Claude** ([`prompts/02_CLAUDE_AUDITOR.md`](prompts/02_CLAUDE_AUDITOR.md)):
+   - Pegas el aviso de Gemini + el borrador (y el PDF/EPUB si aplica).
+   - Claude audita, corrige y te entrega `02_auditoria_claude.md` y el archivo descargable **`curso_final.json`**.
+3. **Subes la carpeta a GitHub** (`catalog/libros/<slug-del-libro>/`):
+   - La GitHub Action [`update-catalog-index.yml`](.github/workflows/update-catalog-index.yml) detecta **`curso_final.json`** y actualiza `catalog/index.json` **sola** en segundos (ignorando borradores).
+4. **Mentoría se actualiza sola**:
+   - Al abrir la app, volver a ella, recuperar conexión o cada 5 minutos en segundo plano, Mentoría descarga automáticamente los cursos nuevos o actualizados desde este repositorio.
