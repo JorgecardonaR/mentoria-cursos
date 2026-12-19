@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T21:03:13.850Z",
+  "updatedAt": "2026-12-19T21:04:04.905Z",
   "courses": [
     {
       "id": "albertellis",
@@ -9,7 +9,7 @@
       "author": "Albert Ellis y Robert A. Harper",
       "category": "Psicología",
       "version": "1",
-      "updatedAt": "2026-12-19T21:03:13.850Z",
+      "updatedAt": "2026-12-19T21:04:04.905Z",
       "sourceFormat": "pdf"
     }
   ]
