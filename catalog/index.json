@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T21:04:04.905Z",
+  "updatedAt": "2026-12-23T13:13:52Z",
   "courses": [
     {
       "id": "albertellis",
@@ -8,8 +8,8 @@
       "title": "Una nueva guía para una vida racional",
       "author": "Albert Ellis y Robert A. Harper",
       "category": "Psicología",
-      "version": "1",
-      "updatedAt": "2026-12-19T21:04:04.905Z",
+      "version": "2",
+      "updatedAt": "2026-12-23T13:13:52Z",
       "sourceFormat": "pdf"
     }
   ]
