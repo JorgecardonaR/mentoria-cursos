@@ -2,7 +2,7 @@
   "source": {
     "format": "pdf",
     "fileName": "ellis-albert-una-nueva-guia-para-una-vida-racionalpdf-5-pdf-free.pdf",
-    "estimatedStudyMinutes": 120
+    "estimatedStudyMinutes": 240
   },
   "title": "Una nueva guía para una vida racional",
   "author": "Albert Ellis y Robert A. Harper",
@@ -516,81 +516,100 @@
       "Capítulo 10: Cómo abordar la necesidad extrema de aprobación — Creencia irracional núm. 1 (págs. 133-149)",
       "Capítulo 11: Cómo reducir su temor extremo al fracaso — Creencia irracional núm. 2 (págs. 151-164)",
       "Capítulo 12: Cómo dejar de culparse y comenzar a vivir — Creencia irracional núm. 3 (págs. 165-178)",
-      "Capítulo 13: Cómo sentirse frustrado, pero no deprimido o enfurecido — Creencia irracional núm. 4 (págs. 179-190)"
+      "Capítulo 13: Cómo sentirse frustrado, pero no deprimido o enfurecido — Creencia irracional núm. 4 (págs. 179-190)",
+      "Capítulo 14: El control de su propio destino emocional (págs. 197-204)",
+      "Capítulo 15: Vencer la ansiedad y el pánico (págs. 205-220)",
+      "Capítulo 16: Cómo lograr autodisciplina (págs. 221-232)",
+      "Capítulo 17: Rescriba su propia historia personal (págs. 233-244)",
+      "Capítulo 18: Cómo aceptar y hacer frente a los hechos inexorables de la vida (págs. 245-256)",
+      "Capítulo 19: Cómo vencer la inercia y absorberse creativamente (págs. 257-264)",
+      "Capítulo 20: Otros enfoques racionales para vivir bien (págs. 265-282)",
+      "Capítulo 21: Enfoques emotivos y conductuales adicionales para vivir bien (págs. 283-298)",
+      "Capítulo 22: Evidencias científicas que apoyan los principios y la práctica de la TREC (págs. 299-302)",
+      "Capítulo 23: La adquisición de filosofías racionales profundas para trastornarse menos y ser menos trastornable (págs. 303-312)"
     ],
     "excludedChapters": [
-      "Capítulos 14 a 23 (págs. 191 en adelante: Creencias irracionales núm. 5 a 10, inercia y abulia, y capítulos de cierre). Exclusión de alcance heredada del borrador: este curso cubre Prefacio–Cap. 13. Los capítulos excluidos están en el PDF y pueden integrarse en una segunda parte del curso."
+      "Bibliografía, índices y datos de los autores (págs. 313-351)"
     ]
   },
   "criticalLimits": [
     {
       "id": "lim1",
       "claimId": "cl1",
-      "thesisTopic": "Evidencia basada en relatos clínicos seleccionados y estilo terapéutico altamente confrontativo",
+      "thesisTopic": "Casos elegidos por los autores y un estilo terapéutico muy confrontativo",
       "evidenceLevel": "case_and_experience",
       "scopeLimits": [
-        "El uso del humor irónico y la confrontación directa —bromear sobre «cortarse la yugular» ante una paciente con ideación suicida (caso Marlo, Cap. 8, pp. 99-100) o reírse abiertamente de la desolación de Myra tras una ruptura sentimental reciente (Cap. 13, pp. 184-185)— resulta riesgoso si lo replica un lector sin formación clínica o un terapeuta sin alianza sólida.",
-        "Los casos narrados en el libro son anécdotas clínicas retrospectivas sin grupo de control.",
-        "En el caso Marlo el autor afirma que cualquier cliente «dispone del privilegio de decidir dejar de vivir» y que no se muestra «demasiado afectado» ante amenazas suicidas (p. 100). Esa postura no debe trasladarse a la autoayuda: ante ideas de suicidio, la indicación es contactar de inmediato una línea de crisis o un servicio de urgencias."
+        "Harper pregunta «en un tono casi de broma» a Marlo, que acaba de hablar de suicidarse, por qué piensa cortarse la yugular (pág. 100). También admite que se ríe un poco de Myra, desolada tras una ruptura (págs. 184-185). No lo imite con otra persona ni consigo mismo.",
+        "Harper escribe que cualquier persona «dispone del privilegio de decidir dejar de vivir» y que no se muestra «demasiado afectado» ante una amenaza de suicidio (pág. 100). No lleve esa postura a la autoayuda: ante ideas de suicidio, contacte de inmediato con una línea de crisis o un servicio de urgencias.",
+        "Los casos del libro son relatos de los propios terapeutas, sin grupo de comparación. Ilustran una idea; no la prueban."
       ],
       "counterarguments": [
-        "Los protocolos modernos de intervención en crisis suicida y duelo agudo priorizan la validación empática, la evaluación estructurada del riesgo y la seguridad antes de cualquier debate cognitivo."
+        "A favor de los autores: Harper explica que, en su experiencia, hablar del suicidio de forma abierta y directa suele ser el mejor contraataque (pág. 100), y que desea «encarecidamente» que sus clientes reconsideren (pág. 101).",
+        "En contra: ante una crisis suicida o un duelo reciente conviene escuchar, valorar el riesgo y dar seguridad antes de discutir creencias (valoración del curso, sin estudio citado)."
       ],
       "provenance": "external_evidence"
     },
     {
       "id": "lim2",
       "claimId": "cl4",
-      "thesisTopic": "Subestimación relativa del trauma complejo, el apego temprano y la neurobiología de la emoción",
+      "thesisTopic": "El peso de las creencias frente al trauma, la infancia y la biología",
       "evidenceLevel": "conceptual_framework",
       "scopeLimits": [
-        "No aplica de manera aislada en trastorno de estrés postraumático complejo (TEPT-C), violencia crónica, neurodivergencias con disfunción ejecutiva severa o depresión mayor endógena.",
-        "Aunque los autores reconocen los hallazgos de Bowlby y Harlow sobre privación afectiva temprana (pp. 87-88), su tesis operativa atribuye la persistencia del sufrimiento casi por completo al autoadoctrinamiento verbal presente."
+        "Los autores no niegan el daño temprano: dicen que los niños necesitan atención, apoyo y amor, y que la desatención grave o el abuso suelen dejar trastornos (págs. 87-88). Aun así, sostienen que las adversidades contribuyen en gran medida y que los trastornos surgen al combinarse con las creencias (pág. 90).",
+        "Admiten problemas biológicos o bioquímicos y aconsejan considerar medicación, psicoterapia u otros medios en una depresión severa (pág. 131).",
+        "Las técnicas de este curso no bastan por sí solas ante trauma, violencia continuada o depresión grave (valoración del curso, sin estudio citado). Busque atención profesional."
       ],
       "counterarguments": [
-        "La neurociencia afectiva y la terapia de trauma contemporáneas demuestran que las memorias traumáticas implícitas y la desregulación del sistema nervioso autónomo requieren intervenciones somáticas, relacionales o de exposición gradual, no solo refutación filosófica."
+        "Falta demostrar que cambiar las creencias sea lo que produce la mejoría. En 26 estudios de depresión, la terapia cognitivo-conductual redujo el pensamiento disfuncional, pero sin diferencia significativa en conjunto con otras psicoterapias ni con medicación (Cristea y otros, 2015).",
+        "Una revisión crítica halló poca evidencia de que añadir técnicas para discutir pensamientos aumente de forma significativa la eficacia de la terapia (Longmore y Worrell, 2007). Recibió una réplica en 2008.",
+        "Algunas personas con trauma pueden necesitar trabajo corporal, relacional o de exposición guiada, además de revisar ideas (valoración del curso, sin estudio citado)."
       ],
       "provenance": "external_evidence"
     },
     {
       "id": "lim3",
       "claimId": "cl8",
-      "thesisTopic": "Sesgo de época y riesgo en dinámicas de maltrato o desigualdad en la pareja",
+      "thesisTopic": "Sesgo de época y riesgo ante el maltrato o la desigualdad en la pareja",
       "evidenceLevel": "case_and_experience",
       "scopeLimits": [
-        "En el caso de Mary M. (Cap. 13, págs. 181-183), sugerir responder a la negligencia y desconsideración del marido durante el embarazo con mayor amabilidad y mayor entrega sexual puede normalizar la sumisión en relaciones abusivas o manipuladoras.",
-        "Refleja normas de género de una obra originada en 1961 y revisada en 1997."
+        "A Mary, a quien su marido trataba mal durante el embarazo, Ellis le propone responder con más amor y amabilidad (págs. 181-182). La mayor entrega sexual fue decisión de ella, no un consejo de Ellis, aunque el libro la presenta como parte del éxito (pág. 183). No lo tome como modelo.",
+        "Ellis le dice que se daña más ella que él (pág. 181). Es su juicio sobre un caso: no sirve para culpar a quien sufre maltrato.",
+        "El consejo refleja ideas de su época sobre la pareja (valoración del curso, sin estudio citado)."
       ],
       "counterarguments": [
-        "Aunque los autores añaden brevemente que si él no cambia ella puede abandonarlo (pág. 183) y que conviene distanciarse del abuso (pág. 178), en contextos de violencia psicológica o física la prioridad clínica es la protección y los límites firmes, no premiar conductas dañinas."
+        "A favor de los autores: Ellis reconoce que no es justo, y el libro dice que, si él no hubiera mejorado en un tiempo razonable, ella habría hecho planes para dejarlo (pág. 183). También aconseja poner límites y mantenerse a distancia de quien abusa (pág. 178).",
+        "En contra: si hay violencia física o psicológica, lo primero es la seguridad y el apoyo, no ganarse el cariño de quien daña (valoración del curso, sin estudio citado)."
       ],
       "provenance": "external_evidence"
     },
     {
       "id": "lim4",
       "claimId": "cl5",
-      "thesisTopic": "Individualismo pragmático y relativismo en la definición de «racionalidad»",
+      "thesisTopic": "Una idea de lo «racional» centrada en las metas de cada persona",
       "evidenceLevel": "conceptual_framework",
       "scopeLimits": [
-        "Definir lo racional únicamente como lo que ayuda a sobrevivir y maximizar el disfrute propio con mínimo conflicto social puede chocar con éticas comunitarias, deberes cívicos de sacrificio o culturas colectivistas."
+        "Lo racional se define por lo que ayuda a sobrevivir y a alcanzar los objetivos que uno elige. Los autores admiten que sus criterios son «hasta cierto punto individualistas» y añaden otro: interesarse también por los demás (pág. 47).",
+        "El método ayuda a perseguir metas, pero no dice cuáles merecen la pena ni resuelve un choque entre el deber y el bienestar propio (valoración del curso, sin estudio citado)."
       ],
       "counterarguments": [
-        "La psicología social y la ética aplicada advierten que el bienestar duradero también se nutre de vínculos de interdependencia profunda y compromisos morales que trascienden el cálculo de conveniencia personal."
+        "A favor de los autores: el libro no defiende el egoísmo. Dice que una vida racional significa interés propio e interés social (pág. 312).",
+        "En contra: ese interés por los demás se justifica en parte porque también conviene a uno mismo (pág. 108); otras éticas y culturas ponen por delante la comunidad o el compromiso (valoración del curso, sin estudio citado)."
       ],
       "provenance": "external_evidence"
     },
     {
       "id": "lim5",
       "claimId": "cl1",
-      "thesisTopic": "La evidencia que el libro ofrece es anecdótica; la evidencia externa es moderada y en parte correlacional",
+      "thesisTopic": "El libro cita estudios, pero son de terapia y casi no da sus datos",
       "evidenceLevel": "broad_empirical",
       "scopeLimits": [
-        "El libro sustenta sus afirmaciones en casos clínicos de los propios autores, seleccionados retrospectivamente y sin seguimiento sistemático; no reporta tasas de éxito ni recaídas.",
-        "La evidencia externa respalda la TREC con efectos moderados (David et al., 2018: d = 0,58 frente a otras intervenciones, 84 artículos), pero los estudios son heterogéneos y muchos pequeños; ese efecto no equivale al de un lector que se autoaplica el libro sin terapeuta."
+        "El capítulo 22 admite que muchas evidencias son todavía anecdóticas, y cita más de 250 estudios de TREC y alrededor de mil de otras terapias cognitivo-conductuales. No da cifras de mejoría ni de recaídas; remite a resúmenes de otros autores (pág. 300).",
+        "Una revisión de 84 artículos halló un efecto de la TREC de d = 0,58 frente al conjunto de grupos de comparación y de d = 0,88 frente a no recibir tratamiento. En participantes clínicos no hubo diferencia significativa con otras terapias ni con medicación, y a mayor calidad del estudio, menor efecto (David y otros, 2018).",
+        "Esos resultados no son los de quien lee por su cuenta. En depresión, la autoayuda sin guía rindió menos que la terapia y que la autoayuda guiada (Cuijpers y otros, 2019)."
       ],
       "counterarguments": [
-        "A favor de los autores: el metaanálisis de Vîslă et al. (2016) encuentra una asociación consistente entre creencias irracionales y malestar psicológico (r = 0,38), y la TREC es antecedente directo de la terapia cognitivo-conductual, la intervención psicológica con mayor base empírica.",
-        "En contra: una asociación correlacional admite causalidad inversa (el malestar también genera pensamientos absolutistas), lo que debilita la versión fuerte de que «no es A sino B» lo que causa C."
+        "A favor de los autores: en 100 muestras, más creencias irracionales se asociaron con más malestar (r = 0,38; Vîslă y otros, 2016). En adultos, algunos programas de lectura estudiados en ensayos se acompañaron de menos síntomas depresivos a largo plazo (Gualano y otros, 2017).",
+        "En contra: una asociación no prueba causa; el propio libro dice que también «normalmente pensamos del modo en que sentimos» (pág. 32). Además, Daniel David, coautor de las revisiones de 2016 y 2018, figura como director de investigación del Albert Ellis Institute."
       ],
       "provenance": "external_evidence"
     }
@@ -601,11 +620,14 @@
     "targetAudience": "Adultos (45+) con experiencia vital y capacidad de autoexamen que buscan herramientas psicológicas directas, prácticas y sin jerga mística para gestionar conflictos laborales, familiares, de pareja y autocrítica.",
     "promisedTransformation": "Pasar de sentirse víctima pasiva de las circunstancias, las críticas o el pasado a convertirse en agente activo de su respuesta emocional, reemplazando el pánico, la depresión y la ira por pesar realista, aceptación incondicional y acción resolutiva.",
     "coreMentalModels": [
-      "Modelo O-A-B-C (Objetivos, Adversidades, Creencias racionales/irracionales, Consecuencias saludables/malsanas)",
-      "Distinción entre Emociones Negativas Saludables (pesar, molestia) y Malsanas (depresión, ira, pánico)",
-      "Las Tres Introspecciones (origen cognitivo, mantenimiento presente, trabajo persistente de cambio)",
-      "Aceptación Incondicional de Uno Mismo frente a la Autoestima Condicional",
-      "Preferencias realistas frente a Exigencias absolutistas (Debermanía y Terribilización)"
+      "A-B-C: lo que siente (C) nace casi siempre de lo que cree (B) sobre el hecho (A); úselo cuando culpe de todo a la situación, pero no para explicar el daño de una agresión o de privaciones extremas (págs. 31 y 90).",
+      "Exigir o preferir: convertir un deseo en «debo» o «tienen que» altera más que desearlo; búsquelo cuando algo lo desborde, sin esperar que preferir evite toda decepción ni confundirlo con resignarse (págs. 81 y 187).",
+      "Emociones saludables y malsanas: pregunte si lo que siente ayuda u obstaculiza sus objetivos, no cuánto duele; falla como regla exacta, y una depresión severa puede requerir otros tratamientos (págs. 46, 131 y 285).",
+      "Evaluar actos, no personas: tras un error o una crítica, juzgue lo que hizo sin ponerse nota como persona; cuesta, no se logra a la perfección y falla si sirve de excusa para no corregir (págs. 69 y 271).",
+      "Sentirse mejor o mejorar: cuando algo lo calme, mire si cambió la creencia o solo pasó el malestar; falla si lo lleva a despreciar el alivio o a dejar una medicación sin su médico (págs. 43 y 291).",
+      "Pensar y actuar: si entiende el problema pero sigue igual, revise la idea y actúe contra ella, porque rara vez basta lo primero; no vale para exponerse a un peligro real (págs. 217 y 296-297).",
+      "Control propio, no ajeno: cuando espere que otro cambie, empiece por su respuesta, porque en los demás se influye y rara vez se controla; falla si sirve para aguantar maltrato o culparse de él (págs. 178 y 308).",
+      "Ser menos trastornable: tras aliviarse, siga practicando para alterarse rara vez y recuperarse antes; falla si lo toma por una promesa de no volver a caer (págs. 303-304 y 311)."
     ],
     "evidenceLevel": "broad_empirical",
     "provenance": "book",
@@ -620,35 +642,38 @@
     {
       "stageNumber": 1,
       "title": "Autoterapia con rigor: por qué comprender no basta sin experimentar",
-      "objective": "Establecer expectativas realistas sobre lo que un libro de autoayuda psicológica puede y no puede lograr, adoptando una postura experimental y activa.",
+      "objective": "Saber qué puede y qué no puede darle un libro de autoayuda, y empezar a probar sus ideas en lugar de solo leerlas.",
       "chapterRef": "Prefacio, Introducción a la 3ª edición y Capítulo 1 (págs. 9-26)",
-      "coreExplanation": "La TREC se aparta tanto del modelo médico pasivo (un experto que «cura» una enfermedad) como del condicionamiento rígido: propone un modelo humanista y educativo donde el adulto es responsable de su propio reentrenamiento. Los autores advierten que leer y asentir no produce cambios profundos; los lectores suelen distorsionar consejos (como Tom V., que confundió no temer a su esposa con amenazarla) o quedarse en la teoría. Sin embargo, cuando una persona aplica con rigor los principios y realiza tareas reales —como Stan al ajustar expectativas irreales sobre su esposa o Bob al descubrir su «fórmula antiinfelicidad»—, la autoterapia genera transformaciones notables, complementando o preparando el terreno para la terapia profesional en casos graves.",
-      "whyItMattersToday": "En la madurez, es frecuente acumular lecturas, podcasts y cursos de desarrollo personal que generan alivio momentáneo pero cero cambio conductual en el trabajo o en casa. Reconocer la brecha entre entender una idea y entrenarla evita el cinismo hacia el cambio personal y orienta la energía hacia experimentos concretos.",
+      "coreExplanation": "Los autores practican la TREC (Terapia Racional Emotivo-Conductual). Sostienen que gran parte del «condicionamiento» es autocondicionamiento, y que un terapeuta, un profesor o incluso un libro pueden ayudarle a reeducarse (pág. 14). Pero la autoterapia tiene límites: la gente suele simplificar las ideas, y muchos lectores las elogian sin practicarlas (págs. 19-20). Tom V. quiso dejar de arrastrarse ante su mujer y la amenazó, convencido de que seguía el consejo de Ellis; solo con más terapia y tras varias recaídas aprendió a actuar con más sensatez (págs. 20-21). A otros les ayudó más la lectura. Stan perdió casi toda la ira contra su esposa tras releer un pasaje, aunque no llegó a ser del todo feliz (pág. 22). Bob, que ya había hecho terapia con Harper, volvió a hablar con sus padres poco después de leer artículos sobre la TREC (pág. 23). Son casos, no pruebas. Lo que los autores piden es experimentar: intentar pensar y actuar según estas ideas y ponerlas a prueba (pág. 26).",
+      "whyItMattersToday": "Es fácil acumular lecturas, pódcast y cursos que alivian un rato y no cambian nada en el trabajo ni en casa. Distinguir entre entender una idea y practicarla le permite dedicar su poco tiempo a pruebas pequeñas y concretas.",
       "keyPrinciples": [
-        "El cambio de personalidad duradero exige autoanálisis persistente y práctica, incluso dentro de una terapia presencial.",
-        "Las normas de la vida racional son sencillas de entender, pero difíciles de ejecutar sin disciplina.",
-        "El lenguaje interno sobregeneralizado («siempre», «imposible», «soy un inútil») fabrica gran parte del sufrimiento cotidiano.",
-        "Un libro no sustituye la atención clínica personalizada en trastornos severos o de base biológica."
+        "Haber leído y comprendido no cambia a nadie «milagrosamente». Los autores avisan de que sus normas quizá le parezcan «sencillas, pero no fáciles» (pág. 26).",
+        "El trabajo propio hace falta incluso con un buen terapeuta. Sin un análisis persistente, según los autores, solo se logran mejorías superficiales y poco duraderas (pág. 25).",
+        "Un buen libro puede complementar o reforzar una terapia, pero no sustituye la atención personalizada (pág. 26). Con problemas emocionales serios, los autores no esperan que la mayoría los supere sin algún contacto intensivo con un terapeuta competente (pág. 21).",
+        "Las creencias toman en gran medida la forma de frases que uno se dice, y esas frases se pueden discutir (pág. 15). «Siempre meto la pata» generaliza en exceso; los autores proponen «a menudo» (pág. 16).",
+        "Fuera del libro: en adultos con depresión, la autoayuda sin guía rindió menos que la terapia o la autoayuda guiada, y no superó a la atención habitual (Cuijpers y otros, 2019). El estudio incluye formatos por internet y no evaluó este libro."
       ],
       "guidelines": [
-        "Lea cada principio con escepticismo sano y sométalo a prueba experimental en una situación real de esta semana.",
-        "Vigile si está traduciendo «no temer la desaprobación» en hostilidad o desprecio hacia los demás.",
-        "Sustituya etiquetas globales sobre usted o terceros por descripciones precisas de conductas observables."
+        "Elija un problema concreto, de intensidad baja o media y sin peligro para nadie.",
+        "Resuma con sus palabras la idea que va a probar, incluidos sus límites: «casi siempre», «a veces», «salvo que».",
+        "Decida qué hará distinto, cuándo y dónde. Que sea algo que pueda comprobar.",
+        "Después, anote qué hizo, qué sintió y qué ocurrió. Si no sirvió, revise la idea o la prueba, sin insultarse.",
+        "Pregúntese si su cambio respeta a los demás. Dejar de temer un enfado no autoriza a humillar ni a amenazar."
       ],
       "actionableKeys": [
-        "Elija un problema recurrente de baja o media intensidad como laboratorio personal para las próximas dos semanas.",
-        "Reescriba 3 frases habituales de su diálogo interno eliminando absolutos («siempre», «nunca», «imposible», «soy un…»)."
+        "Esta semana, haga una sola prueba con una idea del libro en una situación real y escriba el resultado en tres líneas.",
+        "Anote tres frases suyas con «siempre», «imposible» o «soy un…» y reescríbalas de modo que digan solo lo que ha ocurrido."
       ],
       "commonPitfalls": [
-        "Creer que sentirse inspirado tras leer un capítulo equivale a haber cambiado el hábito emocional.",
-        "Aplicar los principios de forma extrema y sin matices, convirtiendo la asertividad en agresión (error de Tom V.).",
-        "Descartar la ayuda profesional cuando existen síntomas persistentes graves o posibles factores orgánicos.",
-        "Usar este curso como sustituto de atención urgente: ante ideas de suicidio o autolesión, contacte de inmediato una línea de crisis o un servicio de urgencias."
+        "Confundir el entusiasmo con el cambio. Al hablar con lectores que elogiaban el libro, los autores solían encontrar que habían hecho muy poco, o incluso lo contrario de lo sugerido (págs. 19-20).",
+        "Convertir la firmeza en agresión, como Tom (pág. 21). Si en su relación hay amenazas o violencia, lo primero es la seguridad de quien las recibe, no practicar este método.",
+        "Creer que el libro basta porque el prefacio lo promete. Allí el editor opina que da más respuestas que un encuentro cara a cara (pág. 11); los autores son más cautos (pág. 21). No deje un tratamiento por leerlo y, ante ideas de hacerse daño, busque ayuda urgente.",
+        "Definir a alguien con una etiqueta. El libro usa «loca» y «borracho», palabras hoy hirientes, aunque enseguida las corrige: son generalizaciones excesivas (pág. 22)."
       ],
       "successCriteria": [
-        "Define un problema concreto de su vida real como laboratorio de práctica.",
-        "Reformula al menos 3 sobregeneralizaciones verbales propias en frases precisas y temporales.",
-        "Diseña un experimento conductual verificable para esta semana."
+        "Explica con un ejemplo propio la diferencia entre entender una idea y practicarla.",
+        "Ha hecho una prueba real y ha anotado el resultado, también si no salió bien.",
+        "Sabe en qué casos pediría ayuda profesional y a quién acudiría."
       ],
       "claimIds": [
         "cl2"
@@ -662,34 +687,38 @@
     {
       "stageNumber": 2,
       "title": "El motor cognitivo de la emoción: el modelo O-A-B-C en acción",
-      "objective": "Desmontar el mito de que los eventos externos causan directamente sus reacciones emocionales, aplicando el modelo O-A-B-C para distinguir creencias racionales de irracionales.",
+      "objective": "Separar lo que ocurre de lo que usted se dice sobre ello, para reconocer qué parte de su reacción puede cambiar.",
       "chapterRef": "Capítulos 2, 3 y 4 (págs. 27-54)",
-      "coreExplanation": "Los humanos funcionamos de forma holística: percibimos, sentimos, actuamos y pensamos simultáneamente. Aunque una emoción breve puede surgir de un estímulo físico o una pérdida repentina, las emociones persistentes se mantienen porque las reestimulamos con pensamientos evaluativos «calientes». El modelo O-A-B-C explica el mecanismo: tenemos Objetivos (O); cuando ocurre una Adversidad (A) que los frustra, nuestras Creencias (B) determinan las Consecuencias (C). Si B es una Creencia Racional (preferencia: «no me agrada fracasar»), produce una Consecuencia saludable (pesar y acción correctiva). Si B es una Creencia Irracional (exigencia: «no debo fracasar y sería un gusano si ocurriera»), produce una Consecuencia malsana (pánico, depresión o ira). El caso del doctor B. (que pasó de la ira y ansiedad a la lástima al cambiar su diálogo interno en minutos) demuestra esta relación directa.",
-      "whyItMattersToday": "Ante un correo hostil de un jefe, un revés financiero o una discusión familiar, asumir que «eso me enfurece» le deja indefenso. Identificar el eslabón B le devuelve margen de maniobra inmediato en negociaciones, liderazgo y convivencia diaria.",
+      "coreExplanation": "Usted tiene Objetivos (O): seguir vivo y sentirse razonablemente feliz (pág. 32). Cuando una Adversidad (A) los frustra, sus Creencias (B) sobre ella generan en gran medida la Consecuencia (C): lo que siente y hace. Si B expresa una preferencia («no me agrada fracasar en mi trabajo»), suele llevar a pesar y a mejorar. Si B es una exigencia («en modo alguno debo fracasar»), suele llevar a horror, depresión o ira (págs. 33-34). El hecho cuenta, y una emoción puede surgir un momento sin pensamiento; pero, para que dure, normalmente hace falta seguir repitiéndose la misma evaluación (págs. 48-49). Los autores lo ilustran con el doctor B., un oyente que discutió con Harper en una conferencia: pasó del enfado y la ansiedad a la lástima y, según Harper, fue porque cambió lo que se decía. El doctor B. reconoció los pensamientos de enfado, pero al final solo le dio la razón «en parte»: es un ejemplo, no una prueba (págs. 27-31).",
+      "whyItMattersToday": "Ante un correo hostil, un revés financiero o una discusión familiar, decir «eso me enfurece» deja toda la salida en manos del otro. Ver qué se está diciendo usted le muestra una parte sobre la que sí puede trabajar, además de actuar sobre el hecho.",
       "keyPrinciples": [
-        "Normalmente usted siente del mismo modo que piensa, y mantiene sus emociones recurrentes mediante su diálogo interno.",
-        "Pensamiento «frío» (valoración amplia y flexible) y pensamiento «caliente» (parcial, evaluativo y somático) operan sobre los mismos hechos con resultados opuestos.",
-        "Las creencias racionales cumplen cinco criterios (Maultsby y TREC): se ajustan a la realidad social, protegen la vida, acercan a objetivos, reducen conflictos internos y consideran el bienestar del grupo.",
-        "Las técnicas físicas (relajación, yoga, fármacos) alivian síntomas, pero el cambio duradero exige modificar la filosofía subyacente."
+        "Las emociones surgen «casi siempre» de pensamientos, actitudes o creencias. Los autores no dicen «siempre» (págs. 31 y 48).",
+        "Pensar, sentir, percibir y actuar ocurren normalmente a la vez. Los autores combinan métodos, aunque para un cambio profundo dan mucho peso al razonamiento (págs. 38, 43 y 45).",
+        "Una creencia es racional si acepta en gran medida los hechos y normas de su entorno, aunque no le gusten; protege su vida; lo acerca a sus objetivos y reduce sus conflictos internos. Son cuatro criterios adaptados de Maultsby; los autores añaden un quinto: tener en cuenta a los demás (pág. 47).",
+        "Un sentimiento negativo es saludable si le ayuda a vivir y a lograr lo que valora. Pensar racionalmente no es volverse frío (págs. 36 y 46).",
+        "Fuera del libro: la terapia basada en este modelo muestra beneficios frente a no recibir tratamiento, pero falta demostrar que cambiar las creencias sea la causa (David y otros, 2018; Cristea y otros, 2015). Son estudios de terapia, no de leer el libro."
       ],
       "guidelines": [
-        "Ante un malestar intenso, trace el mapa hacia atrás: identifique primero C (emoción), luego A (hecho objetivo) y finalmente busque la exigencia oculta en B.",
-        "No intente eliminar toda emoción negativa; apunte a convertir emociones malsanas en negativas saludables.",
-        "Evalúe sus sentimientos por su utilidad para sus objetivos y valores, no por su intensidad."
+        "Parta de C: nombre lo que siente y lo que hizo o quiso hacer.",
+        "Describa A como lo grabaría una cámara, sin interpretaciones, y anote qué objetivo (O) quedó frustrado. Si lo activó un pensamiento o un recuerdo, anótelo tal cual.",
+        "Busque B: la frase que se dijo. Fíjese en «debo», «no debería», «es terrible» o «no puedo soportar…» (pág. 33).",
+        "Escriba la misma idea como preferencia, sin fingir que no le importa: «odio que la gente me trate injustamente» también es una creencia racional (pág. 33).",
+        "Pregúntese a qué lo lleva cada versión y elija qué hará."
       ],
       "actionableKeys": [
-        "Registre por escrito un episodio reciente de enojo o ansiedad separando estrictamente O, A, B y C.",
-        "Redacte la versión RB (preferencia) frente a la versión IB (exigencia) de ese mismo episodio."
+        "Esta semana, registre un enojo o una preocupación de intensidad baja o media, separando O, A, B y C.",
+        "Junto a la exigencia que encontró, escriba la preferencia. Compare qué siente y qué haría con cada una."
       ],
       "commonPitfalls": [
-        "Confundir pensamiento racional con frialdad emocional o represión de sentimientos.",
-        "Tratar la relajación o distracción como cura definitiva sin cuestionar la creencia que reenciende la ansiedad.",
-        "Creer que un sentimiento es «verdadero» o intocable solo porque se siente con mucha intensidad."
+        "Creer que el hecho no importa o que quien sufre tiene la culpa. La agresión física y las privaciones extremas pueden herir gravemente por sí mismas (pág. 90). Revisar lo que se dice no obliga a aguantar maltrato: protéjase y pida ayuda.",
+        "Buscar que nada le afecte. El miedo ante un peligro importante o el pesar ante una pérdida son casi inevitables (pág. 52).",
+        "Quedarse en la relajación o la distracción. Alivian y a veces convienen, pero rara vez cambian la creencia de fondo (pág. 43).",
+        "Tomar un sentimiento por una verdad porque es auténtico. Que lo sienta de veras no lo hace «veraz» (pág. 54); compruebe aparte qué ocurrió."
       ],
       "successCriteria": [
-        "Descompone una reacción emocional real en sus cuatro componentes O-A-B-C.",
-        "Identifica la frase evaluativa exacta que transformó una molestia en ansiedad o furia.",
-        "Redacta una alternativa racional (RB) coherente con sus objetivos."
+        "Separa un episodio propio en O, A, B y C sin mezclar el hecho con su interpretación.",
+        "Encuentra la frase o la imagen que convirtió una molestia en ansiedad o ira.",
+        "Escribe una preferencia que de verdad cree y una acción concreta."
       ],
       "claimIds": [
         "cl1",
@@ -705,33 +734,38 @@
     {
       "stageNumber": 3,
       "title": "Las tres introspecciones y cómo liberarse de la tiranía del pasado",
-      "objective": "Reconocer patrones neuróticos de autosabotaje y aplicar las tres introspecciones para desactivar creencias heredadas del pasado en el presente.",
+      "objective": "Reconocer una conducta que frustra sus propias metas, encontrar la creencia que hoy la mantiene y empezar a actuar de otro modo.",
       "chapterRef": "Capítulos 5, 6 y 7 (págs. 55-95)",
-      "coreExplanation": "La neurosis consiste en «un comportamiento estúpido realizado por personas no estúpidas» que obstaculiza sus propios objetivos (definido por Maultsby y Moore en cinco criterios: distorsión perceptiva, puesta en peligro, autosabotaje de metas, confusión interna excesiva y conflictos innecesarios). Para desmontarla no basta la Introspección núm. 1 (saber qué pasó o qué creencia tiene, como en el psicoanálisis clásico); hacen falta la Introspección núm. 2 (ver que hoy sigue reforzando activamente esa creencia) y la Introspección núm. 3 (trabajar y actuar vigorosamente contra ella, como quien entrena su golpe de tenis). Incluso ante historias difíciles —como el rechazo paterno, un divorcio doloroso (Geraldine) o la culpa sexual (Naomi)—, el pasado ya no existe salvo a través de las exigencias absolutistas que usted sigue repitiéndose hoy. Asimismo, los autores distinguen entre dolor físico y dolor psicológico («sentirse herido» requiere sacralizar las palabras ajenas y menospreciarse).",
-      "whyItMattersToday": "A partir de los 45 años es fácil justificar bloqueos actuales por errores pasados, crianza difícil o fracasos previos. Comprender que la clave está en las creencias vigentes hoy —y no en reescribir la infancia— ahorra años de rumiación estéril y habilita decisiones adultas.",
+      "coreExplanation": "El libro llama «neurosis» a la conducta con la que una persona capaz frustra sus propios objetivos (págs. 64 y 71). Aquí no es un diagnóstico. Para cambiarla, los autores distinguen tres introspecciones, o niveles de comprensión. La primera es saber que tiene un problema y qué lo precedió (pág. 70). La segunda, ver que la creencia sigue ahí en gran medida porque usted se la repite (págs. 70-71). La tercera, convencerse de que conviene cambiarla con firmeza y actuar contra ella (pág. 71). Naomi quería enseñar, pero creía que hacerlo mal probaría que no valía nada (pág. 69). Trabajó las tres durante un año, junto con otros esfuerzos terapéuticos, y consiguió un empleo en la enseñanza (pág. 71). El pasado cuenta: el rechazo de los padres suele ser muy dañino (pág. 90). Pero entender cómo empezó todo difícilmente cura; los autores ponen la clave en lo que usted todavía cree (págs. 86 y 95).",
+      "whyItMattersToday": "Mucha gente sabe explicar de dónde viene su problema y aun así lo repite: evita hablar en público, estalla en casa o abandona lo que empieza. La historia no se puede cambiar. Lo que hoy se dice y lo que hace mañana, en parte sí.",
       "keyPrinciples": [
-        "Un hecho desfavorable (inferioridad física, divorcio, rechazo) solo se convierte en «complejo» cuando se le añade una conclusión global sobre la propia valía.",
-        "La preocupación prudente protege la supervivencia y el bienestar; la preocupación ansiosa paraliza.",
-        "Las distracciones (alcohol, cultos, cambios externos) desvían de las ideas X a las ideas Y sin desactivar X.",
-        "La responsabilidad actual sobre el propio cambio supera la búsqueda interminable de culpables en el pasado."
+        "Un hecho no es lo mismo que la conclusión sobre su valor. Ser más débil que otro es un hecho; verse por ello como alguien poco valioso es lo que los autores llaman «complejo» (pág. 84).",
+        "«He fracasado en este asunto» se puede comprobar. «Soy un inútil» no, y suele estorbar sus objetivos (pág. 73).",
+        "Distraerse puede aliviar un tiempo, pero difícilmente resuelve el problema básico: si la creencia sigue intacta, la conducta tiende a volver (pág. 74).",
+        "Robert H. Moore, colaborador del libro, atribuye la conducta neurótica principalmente a convertir preferencias en exigencias absolutas (pág. 81).",
+        "Fuera del libro: tener más creencias irracionales se asocia con más malestar, sin que eso pruebe la causa (Vîslă y otros, 2016). Que la exigencia sea lo decisivo está en discusión: un experimento con situaciones imaginadas no lo confirmó (Bond y Dryden, 2000), y un ensayo en depresión halló un indicio a favor, que es solo una asociación (Szentagotai y otros, 2008)."
       ],
       "guidelines": [
-        "Audite su comportamiento semanal con los 5 criterios de conducta neurótica de Maultsby.",
-        "Cuando culpe a su pasado de un bloqueo actual, pregúntese qué creencia exacta sigue repitiéndose hoy para mantenerlo vivo.",
-        "Diferencie entre «me perjudicó lo que dijo» (hecho) y «me hirió profundamente» (automenosprecio añadido)."
+        "Elija una conducta suya que se repite y frustra una meta. Mire si con frecuencia distorsiona los hechos, pone en grave peligro su seguridad, frena sus objetivos, le crea confusión interna o provoca conflictos innecesarios: son los cinco criterios de Maultsby (pág. 77).",
+        "Desconfíe del primer motivo. Allen decía que le desagradaban unas asignaturas; detrás estaban la presión de sus padres y el miedo a fracasar y a no ser aceptado (págs. 67-68).",
+        "Escriba la frase exacta que se repite hoy y lo que evita por creerla.",
+        "Cámbiela por una que conserve el deseo sin la exigencia, y elija una acción segura que la contradiga.",
+        "Repita. Los autores comparan explorar las propias creencias con practicar piano o tenis (pág. 56)."
       ],
       "actionableKeys": [
-        "Aplique las tres introspecciones por escrito a un patrón repetitivo que lleve años saboteando sus metas.",
-        "Identifique una «táctica de distracción» que usa para no enfrentar una creencia incómoda y reemplácela por un debate escrito."
+        "Escriba las tres introspecciones, una frase para cada una, sobre un hábito que lleve años repitiendo.",
+        "Haga esta semana una acción pequeña y segura que contradiga la creencia que encontró. Anote qué pasó."
       ],
       "commonPitfalls": [
-        "Quedarse atrapado en la Introspección núm. 1 («entiendo por qué soy así por culpa de mis padres») sin pasar a la acción de la núm. 3.",
-        "Confundir indiferencia estoica extrema con serenidad racional, renunciando a preocuparse por asuntos importantes.",
-        "Creer que un fracaso verificable («fracasé en este proyecto») demuestra una etiqueta indemostrable («soy un fracasado»)."
+        "Quedarse en el origen: «soy así por mi infancia». Comprenderlo puede ser útil, pero no reemplaza el trabajo sobre lo que cree hoy (pág. 95).",
+        "Culpar a quien sufrió. Tras un abuso, los autores ven también un papel en las creencias (pág. 72), y dicen que los niños a menudo «optan por sentirse heridos» (pág. 94). Es una forma arriesgada de hablar: el responsable es quien dañó, y un trauma merece ayuda especializada.",
+        "Dejar una medicación porque el libro cuenta los tranquilizantes entre las distracciones (pág. 74). Eso se decide con su médico.",
+        "Buscar que nada le importe. Preocuparse con medida ayuda a sobrevivir y a convivir; lo que conviene combatir es la preocupación excesiva o ansiosa (pág. 91)."
       ],
       "successCriteria": [
-        "Formula por escrito las tres introspecciones completas sobre un hábito autodestructivo propio.",
-        "Separa un hecho doloroso del pasado de la creencia presente que lo mantiene activo."
+        "Distingue, en un caso propio, lo que ocurrió entonces de lo que sigue creyendo hoy.",
+        "Escribe las tres introspecciones con frases concretas, sin etiquetas sobre su persona.",
+        "Ha hecho al menos una acción contraria a la creencia y puede contar el resultado."
       ],
       "claimIds": [
         "cl4"
@@ -746,34 +780,37 @@
     {
       "stageNumber": 4,
       "title": "Racionalidad con pasión: rechazar la desdicha desesperada sin volverse robot",
-      "objective": "Distinguir la racionalidad pragmática de la racionalización o la rigidez lógica, y desarticular la terribilización que convierte las pérdidas en desesperación.",
+      "objective": "Distinguir la tristeza ante una pérdida de la desesperación que añade una exigencia, y usar la razón como ayuda, no como dogma ni como excusa.",
       "chapterRef": "Capítulos 8 y 9 (págs. 97-131)",
-      "coreExplanation": "Ser racional en TREC no significa convertirse en un autómata frío ni caer en el dogmatismo de la «razón absoluta». Significa pensar de forma sensata, flexible y eficaz para maximizar la felicidad a corto y largo plazo, integrando afectos, arte y placeres (como descubrió Ronald al vencer su miedo a volverse «robótico» y terminar cantando camino a la oficina). También implica evitar dos trampas: racionalizar (inventar excusas plausibles para conductas autodestructivas) e intelectualizar (analizar problemas compulsivamente para evitar resolverlos). Sobre esta base, el Capítulo 9 plantea un objetivo realista: nadie puede garantizarle felicidad constante, pero sí puede aprender a negarse a sentirse desesperadamente infeliz. Desmontar la palabra «terrible» (que implica 100% malo e insoportable) y los «deberías» absolutos —contradictorios porque exigen que no exista lo que ya existe— permite transitar pérdidas reales con tristeza saludable en lugar de colapso depresivo.",
-      "whyItMattersToday": "En la segunda mitad de la vida las pérdidas (salud, seres queridos, cambios de estatus, rupturas) son inevitables. Dominar la diferencia entre tristeza legítima y desesperación autoinducida protege la salud mental y la capacidad de disfrute sin caer en el «pensamiento positivo» ingenuo.",
+      "coreExplanation": "Para los autores, lo racional es lo sensato y eficaz para sus objetivos, con pocos costes innecesarios; incluye la emoción, la sensibilidad y el arte (págs. 112-114). La razón es un medio para aumentar la felicidad, no un fin: llevada al extremo se vuelve dogmatismo (pág. 113). Ronald, un cliente de Harper, temía convertirse en una máquina; semanas después contó que iba casi cantando a la oficina (págs. 110-112). El capítulo 9 aplica esta idea a las pérdidas. No promete felicidad completa, sino aprender a no sentirse «desesperadamente infeliz (casi) nunca» (pág. 117). Separa dos reacciones: el pesar por perder algo que se deseaba, que es saludable, y la depresión, el pánico o la ira, que surgen en gran medida de exigir que esa pérdida no exista (págs. 119-120). «Terrible» añade a lo malo la idea de que es totalmente malo y no debería existir; esa exageración aumenta el pesar y estorba para afrontarlo (pág. 120). Cuestionarla no borra la tristeza ni la gravedad de lo ocurrido.",
+      "whyItMattersToday": "Con los años llegan pérdidas: un empleo, una relación, la salud, una persona querida. Distinguir la tristeza de la exigencia que se le suma puede ayudarle a pedir apoyo y a actuar, sin fingir que todo está bien.",
       "keyPrinciples": [
-        "La razón es un medio para vivir mejor, no un fin absoluto ni un dogma.",
-        "Racionalizar e intelectualizar perpetúan la neurosis; razonar la confronta y la disuelve.",
-        "Nada es más que muy desgraciado o inconveniente; «terrible» es una exageración mágica que arrebata el control.",
-        "Los deberías absolutos generan ansiedad incluso cuando usted tiene lo que desea, por miedo permanente a perderlo.",
-        "La vida racional es un proceso imperfecto con recaídas normales que exigen vigilancia continua; ante depresiones severas resistentes, considere evaluación médica."
+        "Racionalizar es inventar explicaciones plausibles para los propios actos, normalmente sin notar que fallan. Intelectualizar es, entre otras cosas, dar tantas vueltas a un problema emocional que se acaba evitando (pág. 114).",
+        "Un «debería» absoluto choca con los hechos: si algo tuviera que existir siempre, existiría. En cambio, «si quiero sobrevivir, tendré que cuidar lógicamente de mi salud» depende de un objetivo y es legítimo (págs. 121-122).",
+        "Exigir que lo quieran siempre crea ansiedad incluso mientras lo quieren, porque ese amor se puede perder (pág. 123).",
+        "Rara vez hay una victoria completa. Las creencias vuelven de vez en cuando, aunque discutirlas normalmente se hace más fácil (págs. 124-125).",
+        "Fuera del libro: en adultos con depresión, la autoayuda sin guía rindió menos que la terapia y que la autoayuda guiada (Cuijpers y otros, 2019). El estudio incluye formatos por internet y no evalúa este libro."
       ],
       "guidelines": [
-        "Equilibre el interés propio con el interés social, y el placer inmediato con el bienestar futuro.",
-        "Cuando se sorprenda diciendo «sería terrible si…», reemplácelo por «sería muy desagradable e inconveniente, pero podría soportarlo y actuar».",
-        "Detecte si está poniendo «espantapájaros» (excusas sobre perder autenticidad o volverse frío) para evitar el esfuerzo de cambiar."
+        "Ante una pérdida, nombre primero lo que lamenta. No lo minimice ni se ponga plazos para dejar de estar triste.",
+        "Cuando diga «es terrible», separe lo que es malo de lo que usted exige que no exista. Llamarlo «desgraciado» o «inconveniente» deja ver que algo puede mejorar y anima a actuar (pág. 120).",
+        "Si teme volverse frío al cambiar, pregúntese qué pruebas tiene. Ensaye unos días o semanas y juzgue después (págs. 110-111).",
+        "Busque un equilibrio entre el placer de hoy y el de mañana, y entre su interés y el de los demás (pág. 108)."
       ],
       "actionableKeys": [
-        "Tome una preocupación actual y aplique la prueba lógica de los deberías: demuestre por qué ese evento «no debería» ocurrir si ya existe o puede existir.",
-        "Identifique una excusa de «autenticidad» o «naturaleza» (como Miriam en el Cap. 9) que esté usando para protegerse del miedo al rechazo."
+        "Esta semana, elija una contrariedad moderada, no un duelo reciente. Escriba qué tiene de malo, qué exigía usted y un paso posible.",
+        "Anote una razón que se da para no cambiar algo. Separe la parte sensata de la parte exagerada, como hace Ellis con Miriam (págs. 128-129)."
       ],
       "commonPitfalls": [
-        "Esperar eliminar para siempre las creencias irracionales tras un solo intento y desanimarse ante una recaída.",
-        "Caer en el hedonismo impulsivo de corto plazo o en el ascetismo rígido que sacrifica todo disfrute presente.",
-        "Ignorar señales de trastornos de aprendizaje, personalidad o depresión bioquímica que requieren diagnóstico clínico."
+        "Decir a quien está de duelo que su dolor sobra. Los autores sostienen que no es necesario deprimirse ni ante la muerte de la madre (pág. 118). Es una tesis discutible: no la use contra usted ni contra nadie.",
+        "Insistir solo con el libro. Ante una depresión severa que no cede, los autores piden investigar causas biológicas y considerar medicamentos, psicoterapia u otros medios (pág. 131). No deje un tratamiento por su cuenta.",
+        "Imitar el caso Marlo, donde el terapeuta responde casi en broma a una amenaza de suicidio (pág. 100). No es un modelo. Si usted u otra persona piensa en hacerse daño, busque ayuda urgente: emergencias o una línea de crisis.",
+        "Leer que «siempre será capaz de hacerle frente» (pág. 121) como una orden de aguantar. Ante maltrato o peligro, lo primero es protegerse."
       ],
       "successCriteria": [
-        "Refuta por escrito un pensamiento catastrofista propio transformándolo en una evaluación realista de inconveniencia.",
-        "Define un plan de afrontamiento concreto sin recurrir a racionalizaciones."
+        "Explica con un ejemplo propio la diferencia entre pesar y desesperación.",
+        "Reescribe un «es terrible» sin negar lo que duele y añade un paso concreto.",
+        "Reconoce una excusa propia y sabe cuándo pediría ayuda profesional."
       ],
       "claimIds": [
         "cl3",
@@ -789,33 +826,37 @@
     {
       "stageNumber": 5,
       "title": "Creencia irracional 1: de la necesidad extrema de aprobación a la aceptación incondicional",
-      "objective": "Sustituir la dependencia infantil de aprobación universal por el deseo sano de vínculo y la práctica de la aceptación incondicional de uno mismo.",
+      "objective": "Conservar el deseo de ser querido sin convertirlo en exigencia, y aceptarse sin depender del aplauso ni de los logros.",
       "chapterRef": "Capítulo 10 (págs. 133-149)",
-      "coreExplanation": "La Creencia Irracional núm. 1 postula que usted debe tener el amor o la aprobación de todas las personas importantes en su vida. Aunque los niños dependen literalmente de los adultos, los adultos confunden querer aprobación (saludable y práctico) con necesitarla para sobrevivir o valer. Exigir aprobación es una trampa perfeccionista e inalcanzable: consume la energía vital en complacer, genera pánico a perder el afecto, despierta menosprecio en otros y destruye la capacidad de amar activamente (como ocurrió con Earl, que tras perder a su madre cayó en el alcoholismo y en negocios ruinosos buscando adulación). La salida estructural que propone la TREC es revolucionaria: abandonar incluso la «autoestima» condicional (que hoy le eleva si triunfa y mañana le hunde si falla) para adoptar la aceptación incondicional de uno mismo —aceptarse simplemente porque está vivo y elige disfrutar de la existencia— y volcarse en amar y en proyectos externos absorbentes.",
-      "whyItMattersToday": "Muchos adultos siguen tomando decisiones financieras, laborales y familiares para obtener aplauso o evitar críticas de padres, colegas o parejas. Liberarse de la necesidad de aprobación permite liderar con autenticidad, decir no sin culpa y amar sin posesividad.",
+      "coreExplanation": "La Creencia Irracional núm. 1 dice que usted debe tener el amor o la aprobación de todas las personas importantes en su vida (pág. 133). Los autores separan querer de necesitar: la mayoría quiere aprobación y suele sentirse más feliz con ella, pero para un adulto no es una necesidad (págs. 133-134). Los niños, en cambio, dependen literalmente de los adultos (pág. 134). Exigir aprobación fija una meta inalcanzable, trae miedo a perderla y quita tiempo a las metas propias (págs. 138-139). Earl, un cliente de Harper, buscaba en todos la admiración que le daba su madre; cuando el entusiasmo bajaba, se enfurecía y buscaba amigos nuevos (págs. 135-136). La salida que proponen no es subir la autoestima, que depende de hacer algo bien o de agradar. Es la aceptación incondicional: aceptarse porque uno está vivo y decide hacerlo (págs. 147-148). No es indiferencia: renunciar a todo deseo de aprobación puede ser tan perjudicial como obsesionarse con ella (pág. 141).",
+      "whyItMattersToday": "Muchas decisiones de trabajo, dinero o familia se toman para evitar una crítica. Si la aprobación es un deseo y no una condición para valer, resulta más fácil decir que no, escuchar un reproche y querer a alguien sin vigilarlo.",
       "keyPrinciples": [
-        "Querer y preferir aprobación es sano; convertirla en necesidad absoluta es autodestructivo.",
-        "Los demás solo pueden otorgarle valor extrínseco (utilidad o agrado para ellos), nunca su valor intrínseco.",
-        "La autoestima condicional implica siempre su sombra: la poca estimación cuando falla o es rechazado.",
-        "La aceptación incondicional está al alcance de cualquier persona porque nace de una elección, no de méritos ni aplausos."
+        "Conviene conservar algún deseo de aceptación. Las relaciones importan y, en la práctica, la aprobación de ciertas personas ayuda a lograr cosas (págs. 141-142).",
+        "Los demás solo pueden darle un valor «extrínseco»: lo que usted vale para ellos. Los autores dudan seriamente de que exista un valor «intrínseco», el que uno tiene para sí mismo; si existe, dicen, se tiene por decisión propia (pág. 145).",
+        "Considerarse valioso por los aciertos de hoy tiende a llevar a considerarse poco valioso por los errores de mañana (pág. 146).",
+        "Sin esa exigencia se puede amar mejor: es más fácil apreciar al otro y asumir el riesgo de una relación (pág. 141).",
+        "Fuera del libro: aceptarse sin condiciones se asocia con menos malestar, pero es una correlación (Oltean y David, 2018). La autoestima alta también se asocia con mejores resultados, con efectos pequeños y sin que la causa esté clara (Orth y Robins, 2022); no hace falta combatir una buena opinión de sí mismo."
       ],
       "guidelines": [
-        "Ante una crítica, evalúe si contiene información útil para mejorar una conducta, pero rechace cualquier veredicto global sobre su persona.",
-        "Pregúntese periódicamente: «¿Hago esto porque lo quiero yo o para comprar aprobación ajena?».",
-        "Cambie el foco de «ser amado pasivamente» a «amar activamente y comprometerse con proyectos valiosos»."
+        "Pregúntese qué quiere hacer usted y, de cuando en cuando, si actúa por complacer a otros sin darse cuenta (pág. 144).",
+        "Cuando falte el cariño, cuestione la exigencia como Phyllis: «¿De verdad necesito que me adore y me venere a toda hora?». Admita también que le gustaría recibirlo (pág. 144).",
+        "Ante una crítica, mire qué tiene de cierto y aprovéchelo. No acepte que un defecto lo convierta en un inútil (págs. 134-135).",
+        "Céntrese en amar y en actividades que le importen, más que en conseguir amor (págs. 140 y 145)."
       ],
       "actionableKeys": [
-        "Practique esta semana una decisión legítima pero potencialmente impopular (expresar una opinión honesta o declinar un compromiso) tolerando conscientemente la posible desaprobación.",
-        "Redacte su declaración personal de aceptación incondicional evitando palabras como «valioso por mis logros» o «merecedor»."
+        "Esta semana, tome una decisión legítima que pueda no gustar, como declinar un compromiso, en una situación segura. Anote qué temía y qué ocurrió.",
+        "Escriba una frase de aceptación que no dependa de logros ni elogios. Por ejemplo: «Me equivoqué, quiero corregirlo y me acepto igual»."
       ],
       "commonPitfalls": [
-        "Intentar «curar» la necesidad de aprobación buscando técnicas para caer mejor a los demás (error señalado por Phyllis en la terapia de grupo).",
-        "Confundir independencia emocional con indiferencia total hacia los demás o aislamiento antisocial.",
-        "Sustituir la aprobación externa por un orgullo condicional basado en sentirse «mejor persona» cuando actúa bien."
+        "Buscar solo técnicas para agradar más. En un grupo de terapia, Phyllis y Jan explican que el cariño puede aumentar un tiempo, pero la necesidad sigue ahí (pág. 143).",
+        "Usar estas ideas para soportar desprecio o maltrato. No depender de la aprobación no obliga a quedarse: protéjase y pida ayuda.",
+        "Copiar con un familiar la dureza de Harper con Earl (págs. 136-137). Fue una decisión clínica con alguien que tenía problemas de alcohol; negar apoyo no es una técnica de autoayuda.",
+        "Restar importancia a la falta de afecto en la infancia. El libro dice que no debilita necesariamente, pero admite que los niños con frecuencia se dañan al aceptar las críticas (pág. 134). Si usted lo vivió, no fue culpa suya."
       ],
       "successCriteria": [
-        "Distingue claramente entre desear y necesitar aprobación en una situación interpersonal real.",
-        "Actúa según su criterio legítimo tolerando la posible crítica sin colapsar emocionalmente."
+        "Distingue, en una relación concreta, lo que desea de lo que exige.",
+        "Toma una decisión propia y tolera que a alguien no le guste.",
+        "Responde a una crítica hablando de la conducta, sin calificarse entero."
       ],
       "claimIds": [
         "cl5",
@@ -830,33 +871,37 @@
     {
       "stageNumber": 6,
       "title": "Creencia irracional 2: desactivar el temor extremo al fracaso y el perfeccionismo",
-      "objective": "Desvincular la identidad personal del rendimiento y los logros para superar la parálisis por miedo al fracaso y disfrutar del proceso.",
+      "objective": "Buscar buenos resultados sin medir su valor por ellos, para atreverse a intentar, equivocarse y disfrutar de lo que hace.",
       "chapterRef": "Capítulo 11 (págs. 151-164)",
-      "coreExplanation": "La Creencia Irracional núm. 2 sostiene que debe ser completamente competente, adecuado y resolutivo (o destacar en algún área importante) para valer. Esta exigencia convierte la vida en una prueba perpetua donde el miedo al fracaso resulta más paralizante que el fracaso mismo: bloquea a personas brillantes (como Sara, que no plasma su música en papel; Ben, físico exitoso que se siente un fraude por no rendir como Einstein; o Roy, cuya ansiedad de ejecución le provoca impotencia sexual). La TREC desmonta esta creencia demostrando que nadie es competente en todo, que usted no «es» su profesión ni su rendimiento (principio semántico de Bourland/Korzybski), y que la compulsión por superar a los demás nace de un falso orgullo. Al concentrarse en disfrutar el hacer y aceptar la propia falibilidad humana, paradójicamente mejora el desempeño y se asumen más riesgos creativos.",
-      "whyItMattersToday": "En carreras profesionales exigentes o al emprender nuevos proyectos en la madurez, el síndrome del impostor y el miedo a equivocarse frenan la innovación, generan agotamiento y deterioran la vida íntima. Separar el desempeño del «ego» libera creatividad y resiliencia.",
+      "coreExplanation": "La Creencia Irracional núm. 2 dice que usted debe ser completamente competente, adecuado y resolutivo; una variante exige serlo al menos en un área importante (pág. 151). Los autores rechazan ambas: prácticamente nadie domina muchos campos y casi nadie logra una realización perfecta (pág. 152). Quien tiene que triunfar teme fracasar, y ese miedo «muy a menudo» daña más que el fracaso (pág. 154). Puede llevar a esconderse: Sara componía música en su cabeza y rara vez la escribía, para que nadie la examinara (pág. 151). Ben, un físico de 25 años muy bien considerado, se sentía falso y se comparaba con Einstein; al final contó que era más eficaz y disfrutaba más desde que dejó de machacarse (págs. 161-163). Es un caso, no una prueba. Los autores no se oponen al logro, sino a la filosofía perfeccionista (pág. 163). Proponen objetivos elevados, pero no imposibles, y reconocer el fracaso sin evaluarse por él (pág. 160).",
+      "whyItMattersToday": "Un cargo nuevo, un proyecto propio o volver a estudiar traen errores visibles. Si cada error pone en juego lo que usted vale, es fácil aplazar o agotarse. Separar el resultado de la persona le permite corregir y seguir.",
       "keyPrinciples": [
-        "Exigirse perfección es exigir ser sobrehumano bajo pena de sentirse subhumano si se falla.",
-        "El miedo al fracaso sabotea la ejecución al desviar la atención desde la tarea o el placer hacia el pánico evaluativo.",
-        "El proceso creativo es naturalmente irregular; los momentos de pausa son parte normal del rendimiento.",
-        "Escalar una montaña para disfrutar del reto es sano; escalarla para escupir a los que están abajo es neurosis de ego."
+        "Un logro puede traer ventajas, pero no lo convierte en una «persona mejor»; un fracaso tampoco reduce su valor humano (pág. 153).",
+        "Usted no «es» su oficio: es una persona que lo ejerce y que hace muchas otras cosas. Los autores toman esta idea de D. David Bourland (pág. 153).",
+        "La creatividad es desigual: nadie «crea de forma brillante en todo momento» (pág. 162).",
+        "Quien aborda el logro con sensatez probablemente hará mejor las cosas, porque aprende de los errores y asume más riesgos (pág. 160).",
+        "Fuera del libro: más creencias irracionales se asocian con más malestar, sin que eso pruebe la causa (Vîslă y otros, 2016). Un experimento con situaciones imaginadas no confirmó que la exigencia pese más que el contenido de la creencia; midió conclusiones, no emociones (Bond y Dryden, 2000). Un ensayo en depresión sí halló un indicio a favor (Szentagotai y otros, 2008)."
       ],
       "guidelines": [
-        "Enfoque su atención en disfrutar la actividad y mejorar su propia ejecución, no en demostrar superioridad.",
-        "Mantenga metas altas pero realistas, aceptando de antemano que cometerá errores y aprenderá de ellos.",
-        "Cuando falle, diga «he cometido un error en esta tarea» en lugar de «soy un incompetente»."
+        "Dé más peso a hacer que a tener que hacerlo perfectamente (pág. 159).",
+        "Busque primero disfrutar de la actividad y después el éxito en ella. Intente mejorar su trabajo sin obsesionarse por superar a otros (pág. 160).",
+        "Si falla, nombre el error y lo que cambiará. Puede sentirse decepcionado sin concluir «soy un incompetente».",
+        "Pregúntese para qué quiere una meta: por gusto, por el reto o para mirar a otros desde arriba (pág. 164)."
       ],
       "actionableKeys": [
-        "Retome una tarea o proyecto que ha postergado por miedo a hacerlo mal y ejecute una primera versión deliberadamente imperfecta.",
-        "Durante una actividad exigente esta semana, detecte el momento en que empieza a «espiarse a sí mismo» evaluando su desempeño y redirija el foco al proceso."
+        "Retome una tarea sin riesgo grave que aplazó por miedo a hacerla mal. Dedique treinta minutos a una primera versión y muéstrela a alguien de confianza.",
+        "Durante una actividad exigente, note cuándo empieza a vigilarse y vuelva a la tarea. Después apunte qué funcionó y qué corregiría, sin ponerse nota."
       ],
       "commonPitfalls": [
-        "Usar la filosofía racional como truco encubierto para exigir el éxito (como advierte el terapeuta a Roy: no fingir desapego solo para lograr la erección).",
-        "Comparar sus momentos de baja energía con los mejores momentos de figuras excepcionales.",
-        "Confundir la renuncia al perfeccionismo con mediocridad o falta de esfuerzo."
+        "Usar la idea como truco para asegurarse el éxito. Harper advierte a Roy, un cliente con problemas de erección, que fingir desapego no funcionará (pág. 157).",
+        "Atribuir toda dificultad sexual al miedo. El libro cita también el cansancio y la enfermedad entre los motivos de un primer fallo (pág. 155). Si se repite o le preocupa, consulte a un médico.",
+        "Confundir menos perfeccionismo con menos esfuerzo. Se trata de esforzarse por dominar la tarea, no por ser superior (pág. 160).",
+        "Vivir para el éxito. Según los autores, quienes se vuelcan en los logros acaban sobrepasando su resistencia física y rara vez se toman tiempo para disfrutar de lo que hacen. No critican a quien de verdad disfruta trabajando mucho (págs. 153-154)."
       ],
       "successCriteria": [
-        "Ejecuta una acción concreta previamente evitada por miedo al error.",
-        "Evalúa objetivamente el resultado de la tarea sin emitir juicios globales sobre su valía personal."
+        "Termina y muestra una primera versión imperfecta de algo que evitaba.",
+        "Describe un error propio sin convertirlo en un juicio sobre su persona.",
+        "Explica qué disfruta de una meta, además del resultado."
       ],
       "claimIds": [
         "cl6"
@@ -871,34 +916,38 @@
     {
       "stageNumber": 7,
       "title": "Creencias irracionales 3 y 4: soltar la condena y dominar la frustración",
-      "objective": "Eliminar la culpabilidad y la ira mediante la separación entre responsabilidad y condena, y afrontar frustraciones inevitables con serenidad activa.",
-      "chapterRef": "Capítulos 12 y 13 (págs. 165-190)",
-      "coreExplanation": "Los capítulos 12 y 13 abordan dos grandes venenos relacionales y personales. La Creencia Irracional núm. 3 exige que nadie (ni usted ni otros) se comporte mal y condena al infractor como «malvado» o «despreciable». Esta condena es irracional porque el libre albedrío humano es limitado, la ética es situacional, y etiquetar a alguien como «escoria» genera defensividad, parálisis o represalias en vez de corrección (como en el matrimonio de Dave y Karen S., que dejaron de beber y atacarse cuando cerraron «el grifo de la condena» para enfocarse en soluciones). La responsabilidad consiste en reconocer el error y corregirlo por interés propio y social, sin odio. Por su parte, la Creencia Irracional núm. 4 dicta que es «terrible» verse frustrado o tratado injustamente. Contra la hipótesis frustración-agresión, la TREC demuestra que los adultos pueden tolerar frustraciones, cambiar con coraje lo modificable, aceptar con elegancia lo inevitable (fórmula de Niebuhr adaptada a la TREC) y usar la distracción consciente ante dolores físicos persistentes sin convertirla en evasión crónica.",
-      "whyItMattersToday": "Gran parte del desgaste en la dirección de equipos, la crianza de hijos adultos y la vida en pareja proviene de la ira moralista («no debería haber hecho eso») y de la baja tolerancia a contratiempos. Cambiar condena por límites firmes y resolución de problemas transforma radicalmente el clima relacional.",
+      "objective": "Responder a errores, injusticias y contratiempos corrigiendo lo que se pueda, sin condenar a nadie y sin tolerar abusos.",
+      "chapterRef": "Capítulos 12 y 13 (págs. 165-196)",
+      "coreExplanation": "La creencia irracional 3 dice que la gente no debería comportarse de forma injusta y que, si lo hace, hay que condenarla como malvada (pág. 165). Los autores proponen juzgar el acto, no a la persona. Quien se condena suele ocuparse en castigarse o en negar el error, y quizá no llegue a corregirlo (pág. 167). Ser responsable es reconocer lo que uno hizo, sin concluir que es despreciable (pág. 177). La creencia 4 dice que es terrible verse seriamente frustrado o tratado injustamente (pág. 179). Pensar «vamos a ver lo que puedo hacer para cambiarla» puede dejar frustración y pesar, pero no necesariamente abatimiento o enfado (pág. 179). En el caso de Dave y Karen, ella reprochaba y él respondía con sarcasmos y bebía. Al dejar de culparse, empezaron a buscar soluciones (págs. 170-175). Es un ejemplo: los autores avisan de que muchas parejas no avanzan tan rápido (pág. 176).",
+      "whyItMattersToday": "Un error en el equipo, una promesa rota en casa o un proyecto cancelado invitan a buscar un culpable. Separar el acto de la persona permite reclamar, poner límites y decidir el siguiente paso con más claridad.",
       "keyPrinciples": [
-        "La esencia de la neurosis puede resumirse en una palabra: culpabilidad o condena.",
-        "Responsabilidad (reconocer un error y corregirlo) es opuesta a autoinculpación (condenarse como persona indigna).",
-        "La ira refleja arrogancia: exigir que el otro no haga lo que ya ha hecho solo porque a usted le desagrada.",
-        "Si condena duramente a los demás, acabará aplicando la misma vara implacable contra usted mismo.",
-        "Ante frustraciones reales: coraje para cambiar lo cambiable, serenidad para aceptar lo incambiable y sabiduría para distinguirlos."
+        "Cuanto más se condena a alguien, más a la defensiva se pone y menos probable es que admita sus errores (pág. 172).",
+        "El disgusto por lo que otro hace es adecuado. La ira surge al añadir «por tanto no debería hacerlo» (pág. 178).",
+        "Aceptar no es someterse. En gran medida, se trata de aceptar lo inevitable cuando realmente lo es, no lo que se puede cambiar (pág. 187).",
+        "Lamentar mucho una pérdida no equivale a una depresión grave. Según los autores, esta aparece al pensar que lo ocurrido es horrible y no debería ocurrir (pág. 188).",
+        "Fuera del libro: quienes se aceptan sin condiciones suelen tener menos malestar (Oltean y David, 2018, revisión de 26 estudios). Es una asociación; no prueba que aceptarse sea la causa."
       ],
       "guidelines": [
-        "Cuando alguien actúe mal, señale la conducta específica, establezca límites claros (o aléjese si hay abuso) y abandone el juicio global sobre su esencia.",
-        "Cuando sienta ira, pregúntese qué «debería» arrogante está imponiendo a la otra persona.",
-        "Evite el doble problema: no se deprima ni se enfurezca por el hecho de estar frustrado o deprimido."
+        "Nombre el acto y su efecto: «el informe llegó dos días tarde y no pude revisarlo». Deje fuera los juicios sobre la persona entera.",
+        "Ante un error propio, averigüe qué hizo mal, repare lo que pueda y practique otra conducta. Tomar la resolución no suele bastar (pág. 177).",
+        "Si siente ira, busque el «no debería». Cámbielo por «no me gusta; veamos qué puedo hacer».",
+        "Si alguien abusa de usted, ponga límites y mantenga distancia (pág. 178). No necesita convencerlo antes.",
+        "Ante un contratiempo, separe lo que puede cambiar de lo inevitable, y no se disguste además por estar disgustado (pág. 187)."
       ],
       "actionableKeys": [
-        "En su próximo conflicto interpersonal, reemplace una acusación de carácter («eres un egoísta/irresponsable») por una descripción conductual + propuesta concreta de futuro.",
-        "Clasifique 3 frustraciones actuales en «modificables» (defina 1 acción) e «inevitables» (redacte una declaración de aceptación elegante)."
+        "Convierta un reproche pendiente en tres frases: qué ocurrió, qué efecto tuvo y qué pide ahora.",
+        "Anote tres frustraciones actuales. Para las que pueda cambiar, fije una acción; para las demás, escriba «no me gusta y puedo seguir adelante»."
       ],
       "commonPitfalls": [
-        "Creer que dejar de condenar a otros significa tolerar abusos o renunciar a poner límites firmes.",
-        "Usar la «colección de injusticias» del pasado (como Ted en el Cap. 13) para justificar la pasividad o la amargura presente.",
-        "Abusar de distracciones placenteras o sustancias para sentirse mejor a corto plazo sin corregir la creencia irracional de fondo."
+        "Tomar como pauta el caso de Mary M. Ellis le aconsejó más amabilidad con un marido desconsiderado durante su embarazo, aunque también contempló que lo dejara si no mejoraba (págs. 181-183). Es un consejo arriesgado y anticuado. Nadie tiene que ganarse un buen trato con cariño, silencio o sexo. Ante maltrato, protéjase y pida ayuda.",
+        "Apurar un duelo. El libro trata con dureza los lamentos por la muerte de la pareja (pág. 180), y Harper se ríe de la pena de Myra tras una ruptura, aunque admite que tiene sentido estar triste un tiempo (pág. 185). No imite ese tono.",
+        "Quedarse en la distracción. Puede aliviar el dolor físico, pero difícilmente resuelve el problema de fondo (págs. 188-189). Tampoco sustituye la atención médica.",
+        "Exigirse lograrlo a solas. Si sigue condenándose, los autores aconsejan asesoramiento psicológico y considerar psicoterapia y, quizá, medicación (pág. 178)."
       ],
       "successCriteria": [
-        "Resuelve o encuadra un conflicto real sin descalificaciones globales ni autocondena.",
-        "Aplica la regla de serenidad activa distinguiendo lo modificable de lo inevitable ante una frustración concreta."
+        "Describe un conflicto real sin insultos ni etiquetas, tampoco contra usted.",
+        "Distingue responsabilidad de condena y concreta cómo corregirá un error propio.",
+        "Decide ante una frustración si va a actuar, aceptar o poner distancia, y explica por qué."
       ],
       "claimIds": [
         "cl7",
@@ -910,45 +959,311 @@
         "c8"
       ],
       "provenance": "book"
+    },
+    {
+      "stageNumber": 8,
+      "title": "Creencias irracionales 5 y 6: dirigir las propias emociones y afrontar la ansiedad",
+      "objective": "Reconocer qué parte de su malestar puede cambiar y distinguir un peligro real, que pide protegerse, de un temor exagerado, que puede afrontar.",
+      "chapterRef": "Capítulos 14 y 15 (págs. 197-220)",
+      "coreExplanation": "La creencia irracional 5 dice que uno debe ser desdichado ante las dificultades y que apenas puede cambiar sus sentimientos alterados (pág. 197). Los autores responden que tiene mucha capacidad para hacerlo, pero no un control completo: algunos hechos externos causan una molestia considerable (págs. 197-198). Rick S. aprendió a preguntarse, ya deprimido, qué se había dicho. Contó que así salió una vez de ese estado en minutos; es el relato de un cliente en terapia, no un plazo (págs. 199-203). La creencia 6 dice que, si algo es peligroso o temible, hay que obsesionarse con ello y tratar de escapar de forma frenética (pág. 205). El miedo ante un peligro real ayuda a sobrevivir; la ansiedad, en este libro, es un temor exagerado o innecesario (pág. 205). Si el peligro es real, conviene reducirlo. Si el temor es exagerado, proponen discutir la creencia y hacer una y otra vez lo que se teme (págs. 216-217).",
+      "whyItMattersToday": "Una reunión difícil, un examen médico o un mensaje sin respuesta pueden ocupar el día entero. Preguntarse «¿hay un peligro o lo estoy agrandando?» ayuda a elegir entre protegerse y seguir adelante.",
+      "keyPrinciples": [
+        "Mucha gente gasta su energía en controlar a los demás y cree que no puede cambiar lo propio, que habitualmente sí es posible (pág. 197).",
+        "«No puedo controlar mis sentimientos» normalmente describe un momento de gran alteración corporal. Si observa e interrumpe las creencias irracionales con las que se altera, puede recuperar el control, a veces pronto (pág. 199).",
+        "La mayor parte de los pensamientos llamados inconscientes son bastante accesibles: basta «escarbar un poco» (pág. 201).",
+        "Tomadas unas precauciones razonables, preocuparse no libra de la desgracia y resta capacidad para abordar el peligro (pág. 206).",
+        "Fuera del libro: exponerse a lo temido es eficaz en fobias específicas (Wolitzky-Taylor y otros, 2008). En trastornos de ansiedad rindió parecido a la terapia cognitiva (Podina y otros, 2019). Son tratamientos, no lectores por su cuenta."
+      ],
+      "guidelines": [
+        "Compruebe primero si hay un daño posible y real. Si lo hay, haga algo práctico para reducirlo (pág. 206).",
+        "Si no lo hay, busque la frase «¿no es terrible que...?» y pregúntese por qué iba a serlo (pág. 216).",
+        "Ante una crítica severa, pregúntese qué motivos tiene quien la hace y qué hay de cierto en ella. Solo si la cree merecida, corrija su conducta o acepte el defecto y la desaprobación (pág. 203).",
+        "Elija una situación segura que evita y practíquela varias veces, empezando por algo asequible.",
+        "Si el temor vuelve, acéptelo y trabájelo de nuevo. Los autores lo consideran normal (págs. 219-220)."
+      ],
+      "actionableKeys": [
+        "Escriba tres preocupaciones de esta semana y clasifíquelas: peligro real, temor exagerado o no lo sé. Asigne a cada una una acción.",
+        "La próxima vez que se altere, espere a calmarse y anote qué se dijo justo antes."
+      ],
+      "commonPitfalls": [
+        "Usar estas ideas para aguantar maltrato. Otros sí pueden hacerle daño físico (pág. 197), y eso no se arregla cambiando de pensamiento. Póngase a salvo y pida ayuda.",
+        "Leer el caso de Jane como culpa suya. Su padre la golpeaba y su primer marido la maltrataba; Ellis reconoce que había peligro real, pero también le reprocha cómo reaccionó (págs. 208-211). La responsabilidad es de quien agrede.",
+        "Avergonzarse de la ansiedad. Jane acabó «ansiosa por su ansiedad» (pág. 213); los autores piden no condenarse por sentirla (pág. 219).",
+        "Esperar el resultado de Rick. Harper le dice que «rara vez se volverá a deprimir» (pág. 202), una promesa excesiva. Si la depresión o el pánico persisten, acuda a un profesional; si piensa en hacerse daño, busque ayuda inmediata."
+      ],
+      "successCriteria": [
+        "Distingue con un ejemplo propio el miedo que protege de la ansiedad que exagera.",
+        "Encuentra la frase que alimentó un malestar reciente.",
+        "Practica varias veces una situación segura que evitaba, o reduce un peligro real."
+      ],
+      "provenance": "book"
+    },
+    {
+      "stageNumber": 9,
+      "title": "Creencia irracional 7: de la salida fácil a la autodisciplina",
+      "objective": "Reconocer cuándo la salida fácil le sale cara y sostener una tarea que le acerca a algo que usted quiere.",
+      "chapterRef": "Capítulo 16 (págs. 221-232)",
+      "coreExplanation": "La creencia irracional núm. 7 dice que usted puede evitar fácilmente muchas dificultades y responsabilidades y seguir llevando una vida satisfactoria (pág. 221). Evitar alivia en el momento, pero después incomoda. En la mayoría de los casos lleva a actividades menos gratificantes y a confiar menos en las propias capacidades (págs. 221 y 226). Un ejemplo es Brian, un cliente de Ellis que no terminaba su tesis y culpaba a su «maldita pereza natural». Ellis lo dudó: Brian preparaba a fondo sus clases, donde la recompensa era inmediata (págs. 228-229). Le propuso otros motivos: exigencia de aprobación inmediata, inercia, falta de hábitos de trabajo, rebeldía ante el esfuerzo y temor al fracaso (págs. 229-231). Cada aplazamiento le traía críticas y dudas, y las dudas lo llevaban a aplazar más (págs. 230-231). Al final se puso a trabajar y un año más tarde obtuvo el doctorado (pág. 232). Es un caso, no una prueba.",
+      "whyItMattersToday": "Un examen médico, una conversación pendiente o un informe largo no desaparecen por aplazarlos. Saber qué se dice usted al posponerlos le permite empezar por una parte pequeña, en lugar de esperar a tener ganas.",
+      "keyPrinciples": [
+        "No se trata de cargarse de tareas innecesarias. Importan las que le ayudan a sobrevivir o a conseguir objetivos beneficiosos para usted (pág. 226).",
+        "Empezar suele ser lo más difícil y pide un impulso extra. Después la tarea se va haciendo más fácil y, en ocasiones, se disfruta (pág. 227).",
+        "Los autores no defienden el trabajo por el trabajo (pág. 225). Hablan de «hedonismo a largo plazo»: aquí lo entendemos como buscar también el disfrute de mañana (pág. 228).",
+        "El exceso de disciplina puede sabotear tanto como eludir un autocontrol saludable (pág. 227).",
+        "Tener esperanza no basta. Ellis le pide a Brian que tome la determinación activamente: descubrir las ideas que lo frenan, cuestionarlas y ponerse a trabajar (págs. 231-232)."
+      ],
+      "guidelines": [
+        "Elija una meta que usted considere necesaria o deseable, no una que solo esperan los demás (pág. 226).",
+        "Detecte la frase con la que aplaza, como «no creo que pueda disciplinarme». Respóndale: «Dispongo de la capacidad para disciplinarme a mí mismo, aun cuando me resulte difícil» (pág. 226).",
+        "Márquese un programa regular, con submetas y un mínimo diario (pág. 227).",
+        "Dese la recompensa después de cumplir, no antes (pág. 227).",
+        "Si falla un día, retome el mínimo al siguiente sin duplicarlo como castigo."
+      ],
+      "actionableKeys": [
+        "Elija una tarea aplazada y trabaje en ella diez minutos al día durante una semana. Anote qué se dijo antes de empezar.",
+        "Escriba qué alivio le da posponerla hoy y qué le costará dentro de un mes."
+      ],
+      "commonPitfalls": [
+        "Llamar pereza a todo. A Brian, Ellis le dijo que la cuestión no era si podía, sino si quería (pág. 231). Se lo dijo a él; no es una regla general. Si le cuesta de forma persistente, puede haber un problema de salud, de ánimo o de atención: consulte.",
+        "Endurecer la tarea para que parezca más «noble», o seguir las reglas con rigidez (pág. 227).",
+        "Copiar el ejemplo de Augie, a quien se anima a rodear con el brazo a una amiga y a seguir intentándolo (págs. 221-222). El riesgo razonable es preguntar. Un «no» se respeta.",
+        "Tomar como modelo el caso de Janice, que mezcla el peso con el atractivo (pág. 222). No use la comida como premio o castigo si le genera conflicto."
+      ],
+      "successCriteria": [
+        "Nombra una tarea aplazada y la frase que la sostiene.",
+        "Cumple un mínimo diario durante una semana, o lo ajusta si era excesivo.",
+        "Explica para qué quiere esa meta sin recurrir a lo que otros esperan."
+      ],
+      "provenance": "book"
+    },
+    {
+      "stageNumber": 10,
+      "title": "Creencia irracional 8: su pasado influye, pero no decide",
+      "objective": "Distinguir lo que aprendió en otra época de lo que le sirve hoy, y ensayar una respuesta nueva.",
+      "chapterRef": "Capítulo 17 (págs. 233-243)",
+      "coreExplanation": "La creencia irracional núm. 8 dice que, si algo influyó fuertemente en su vida, ha de seguir determinando lo que siente y hace (pág. 233). Los autores admiten que el pasado influye a veces, pero no que tenga que ser decisivo: usted puede cambiar «hasta cierto punto» (pág. 236). Harper cuenta el caso de Harold, que desde niño tenía accesos de ira e intimidaba con ellos. Buscó ayuda cuando Kelly, su pareja, le advirtió que lo dejaría (pág. 237). Su madre había recompensado las rabietas, y él siguió buscando esa ventaja (pág. 238). Harper le propuso cambiar tanto su filosofía como sus actos. También le pidió no tomar una recaída como prueba de que no podía cambiar, sino mirar qué se había dicho antes (pág. 240). A las seis semanas, Harold contó que no había tenido más ataques (pág. 240). Es el relato de un caso. No prueba el método ni aconseja quedarse con alguien que intimida.",
+      "whyItMattersToday": "«Siempre he sido así» puede cerrar la puerta a cambiar de oficio, pedir ayuda o tratar de otro modo a un hijo. Revisar si una vieja respuesta todavía sirve abre opciones, sin negar lo que usted vivió.",
+      "keyPrinciples": [
+        "Que algo sea cierto en unas circunstancias no lo hace cierto en todas. Un padre cruel no convierte en tiránica a toda autoridad (págs. 234-235).",
+        "Muchas conductas adecuadas en una época dejan de serlo en otra, como lloriquear o tener rabietas para conseguir algo (pág. 235).",
+        "La transferencia es trasladar a personas de hoy, de forma inadecuada, sentimientos que tenía por otras del pasado. Por ejemplo, rebelarse contra un jefe porque recuerda a unos padres despóticos (pág. 235).",
+        "Los viejos hábitos hacen, como mucho, más difícil cambiar que seguir igual, pero no imposible (págs. 242-243).",
+        "Fuera del libro: practicar ante lo que se teme es eficaz en fobias específicas (Wolitzky-Taylor y otros, 2008). En trastornos de ansiedad no superó a la terapia cognitiva (Podina y otros, 2019). Son tratamientos, no lectores por su cuenta."
+      ],
+      "guidelines": [
+        "Nombre una reacción antigua que hoy estorba un objetivo suyo.",
+        "Compare las dos épocas: qué se parece y qué es distinto ahora.",
+        "Elija una respuesta nueva y segura, y repítala. Los autores piden pensar y actuar (pág. 242).",
+        "Ensáyela con la imaginación diez minutos al día: deje que surja la ansiedad y cámbiela por pesar o decepción, cambiando lo que se dice (pág. 242).",
+        "Si recae, anote qué se dijo justo antes y qué hará la próxima vez (pág. 240)."
+      ],
+      "actionableKeys": [
+        "Complete por escrito: «Antes hacía… porque…; hoy, en cambio, puedo…».",
+        "Practique la respuesta nueva tres veces esta semana en una situación de poca dificultad."
+      ],
+      "commonPitfalls": [
+        "Concluir que el pasado no importa. El libro llega a decir que esa influencia «ha perdido su efecto» (pág. 234), pero luego reconoce que influye «significativamente» (pág. 241). Nadie tiene la culpa del daño que le hicieron.",
+        "Enfrentarse a quien lo maltrató. El consejo de arriesgarse a la desaprobación del padre (pág. 242) no vale si hay peligro. Trabaje los recuerdos de abuso con un profesional, no a solas.",
+        "Esperar un plazo fijo. Los autores hablan de resultados notables en pocos meses, pero advierten que «no siempre ocurre así» (pág. 236). No deje por eso una terapia en curso.",
+        "Imitar todos los ejemplos. El libro propone obligarse, entre otras cosas, a besar a una chica en la primera cita (pág. 242) y no menciona su consentimiento. Practique solo lo que respete al otro."
+      ],
+      "successCriteria": [
+        "Describe una reacción antigua y la situación actual sin confundirlas.",
+        "Ha practicado una respuesta distinta en una situación segura.",
+        "Usa un tropiezo para ajustar el plan, no para declararse incapaz."
+      ],
+      "provenance": "book"
+    },
+    {
+      "stageNumber": 11,
+      "title": "Creencia irracional 9: aceptar los hechos inexorables sin dejar de actuar",
+      "objective": "Aceptar que algo es como es, aunque le disguste, para decidir mejor qué puede hacer.",
+      "chapterRef": "Capítulo 18 (págs. 245-255)",
+      "coreExplanation": "La creencia irracional núm. 9 dice que las personas y las cosas deberían ser mejores de lo que son, y que es terrible no poder cambiar las realidades inexorables de la vida (pág. 245). Los autores reconocen que mucho va mal. Lo que discuten es la exigencia: que algo le disguste no impide que ocurra (págs. 245-246). Lo ilustran con Laura, enfadada porque su madre viuda derrochaba el dinero del seguro (pág. 248). Ellis no le pidió que lo aprobara: un error sigue siendo un error, pero su madre tenía derecho a equivocarse (págs. 249-250). También le sugirió, como hipótesis, que quizá le dolía el favoritismo de su madre por sus hermanos (págs. 252-253). Laura siguió creyendo que su madre se equivocaba, pero empezó a aceptar ese derecho. Meses después la relación había mejorado y parte del gasto se redujo, «debido posiblemente» a esa mejoría (pág. 253). Aceptar, aquí, es partir de lo que hay, no aprobarlo ni rendirse.",
+      "whyItMattersToday": "Un padre mayor que no sigue consejos, un socio desordenado o una decisión sin opción ideal consumen mucha energía. Separar lo que usted puede hacer de lo que exige que no exista le ayuda a emplearla mejor.",
+      "keyPrinciples": [
+        "Usted puede controlarse en un grado considerable, pero no tiene suficiente poder para controlar la conducta ajena. Los demás pueden ignorar sus consejos (pág. 246).",
+        "Puede rechazar con firmeza una conducta sin rechazar a la persona (pág. 254).",
+        "Decirse que algo es muy desagradable, en vez de terrible, deja actuar con más eficacia (pág. 254).",
+        "Buscar compulsivamente la solución perfecta puede hacerle pasar por alto otras satisfactorias (pág. 247).",
+        "Fuera del libro: más creencias irracionales se asocian con más malestar, sin que eso pruebe causa (Vîslă y otros, 2016). Que la exigencia sea lo que más daña se discute: un ensayo en depresión halló un indicio a favor (Szentagotai y otros, 2008), y un experimento no confirmó lo previsto, aunque midió conclusiones en situaciones imaginadas, no emociones (Bond y Dryden, 2000)."
+      ],
+      "guidelines": [
+        "Pregúntese si el asunto afecta de verdad a su vida, si la otra persona quiere cambiar y si usted tiene tiempo para ayudarla (págs. 253-254).",
+        "Si decide intervenir, intente ver la situación como la ve ella y aconseje con moderación (pág. 254).",
+        "Cambie «esto no debería pasar» por «esto me disgusta; ¿qué puedo hacer?».",
+        "Compare varias opciones razonables y pruebe una, sabiendo que puede fallar (pág. 255).",
+        "Deje abierta la posibilidad de revisarla: sus deseos y las circunstancias pueden cambiar (pág. 255)."
+      ],
+      "actionableKeys": [
+        "Divida en dos columnas un problema actual: «depende de mí» y «no depende de mí». Haga una cosa de la primera.",
+        "Tome una decisión pendiente con una opción suficientemente buena y ponga fecha para revisarla."
+      ],
+      "commonPitfalls": [
+        "Confundir aceptar con soportar maltrato. Este capítulo aconseja ser benévolo incluso con quien actúa con mala intención (pág. 254) y no trata el maltrato. En otro, los autores aconsejan poner límites y mantenerse a distancia de quien abusa (pág. 178). Ante amenazas, control o agresiones, protéjase y pida ayuda; cambiar al agresor no es tarea suya.",
+        "Usar el «derecho a equivocarse» para excusar daños a otros. El ejemplo trata de una madre que gasta su propio dinero (pág. 248). Si alguien se aprovecha de una persona mayor, busque apoyo.",
+        "Creer que aceptar es bajar el nivel. Querer una obra casi perfecta está bien; exigirse ser perfecto es otra cosa (pág. 254).",
+        "Exigirse aceptar de inmediato. Ante una muerte, una enfermedad o una ruptura, la tristeza es comprensible y lleva su tiempo. Aceptar el hecho no obliga a sentirse bien con él."
+      ],
+      "successCriteria": [
+        "Describe un hecho que le disgusta sin añadir «no debería».",
+        "Señala una acción propia y un límite de lo que puede controlar.",
+        "Elige una opción razonable sin esperar la perfecta."
+      ],
+      "provenance": "book"
+    },
+    {
+      "stageNumber": 12,
+      "title": "Creencia irracional 10: de la inercia a la absorción creativa",
+      "objective": "Salir de la pasividad y dar una oportunidad real a una actividad, una persona o una idea que le importe.",
+      "chapterRef": "Capítulo 19 (págs. 257-263)",
+      "coreExplanation": "La creencia irracional núm. 10 dice que se puede conseguir un máximo de felicidad con la inercia y la inactividad, o divirtiéndose pasivamente y sin comprometerse (pág. 257). Los autores no condenan el descanso: leer o ver un partido suele entretener y relajar. Pero, como única dieta, suele llevar al tedio y a la apatía (pág. 257). Proponen la absorción vital, que es implicarse a fondo en algo. Señalan tres formas principales: amar a otras personas, crear cosas y ocuparse de las ideas (pág. 258). El obstáculo es que la inercia tiende a alimentarse a sí misma. Cuanto más deja usted de escribir o pintar lo que dice querer hacer, más le cuesta ponerse (pág. 260). Además, según los autores, quien dice que nada le interesa en general se defiende de un temor, en especial al fracaso (pág. 258). Por eso aconsejan obligarse un poco al principio y probar un tiempo prudencial antes de concluir que algo no gusta (págs. 261-262).",
+      "whyItMattersToday": "Tras una jornada larga, la pantalla es lo más cómodo, y a veces es justo lo que hace falta. Si ocupa todo el tiempo libre, puede desplazar un oficio, una amistad o un proyecto que usted echaba de menos.",
+      "keyPrinciples": [
+        "La confianza en el logro se obtiene con hechos: usted sabe que puede hacer algo porque ya lo ha hecho (pág. 259).",
+        "Elija algo por sí mismo y no para demostrar lo bueno que es. Vale un pasatiempo de escaso valor social, como coleccionar monedas (pág. 261).",
+        "Convienen un proyecto estimulante y de largo alcance, y también algo de variedad (págs. 261-262).",
+        "No toda absorción es sana: la ansiedad intensa y el fanatismo también absorben (págs. 257-258).",
+        "Fuera del libro: los autores desaconsejan buscar la autoestima (pág. 259). Una revisión la asocia con mejores relaciones, trabajo y salud, con efectos pequeños y dudas sobre la causa (Orth y Robins, 2022)."
+      ],
+      "guidelines": [
+        "Recuerde algo que le atraía y que dejó. Pregúntese: «¿No me interesa o temo hacerlo mal?».",
+        "Busque la frase que lo frena, por ejemplo que sería terrible arriesgarse y fracasar, y discútala (pág. 262).",
+        "Elija una acción concreta y repítala hasta que le resulte más fácil (pág. 262).",
+        "Si después de un tiempo razonable no le atrae, busque otra cosa (pág. 262).",
+        "Si la timidez lo frena, pruebe durante una semana a comportarse como una persona más abierta. Es una idea de George Kelly, y los autores aconsejan practicar ese juego de papeles con regularidad (págs. 262-263)."
+      ],
+      "actionableKeys": [
+        "Reserve dos ratos de media hora esta semana para una sola actividad que no sea pasiva. Anote cómo se sintió antes y después, sin exigirse que le entusiasme.",
+        "Fije ahora cuántas veces la probará antes de decidir si sigue."
+      ],
+      "commonPitfalls": [
+        "Tratar toda apatía como inercia. Si casi nada le interesa o le agrada desde hace dos semanas o más, puede ser depresión: consulte a un profesional. No es falta de voluntad. Si piensa en hacerse daño, busque ayuda urgente.",
+        "Sentirse culpable por descansar. La actividad incesante también cansa y tensa (pág. 257).",
+        "Esperar entusiasmo inmediato. La absorción no suele desarrollarse con rapidez (pág. 261).",
+        "Obligarse a costa de otros. El libro sugiere pedir un baile a alguien (pág. 262): lo que se practica es preguntar, nunca insistir."
+      ],
+      "successCriteria": [
+        "Distingue en su semana el descanso que le repone de la pasividad que le aburre.",
+        "Ha probado una actividad las veces que se propuso.",
+        "Decide continuar o cambiar a partir de esa prueba, no del miedo a hacerlo mal."
+      ],
+      "provenance": "book"
+    },
+    {
+      "stageNumber": 13,
+      "title": "Más herramientas: buscar el «debería», imaginar, practicar y atacar la vergüenza",
+      "objective": "Elegir una herramienta de pensamiento, emoción o acción según lo que le esté costando, y usarla sin hacerse daño ni molestar a otros.",
+      "chapterRef": "Capítulos 20 y 21 (págs. 265-298)",
+      "coreExplanation": "Estos capítulos reúnen avances de la TREC, la terapia que creó Ellis (págs. 265-266). El primero es buscar el «debería» que hay tras un malestar: sobre usted, los demás o la vida (págs. 267-269). El segundo corrige una enseñanza anterior: tenerse por bueno solo por existir funciona, pero no se puede comprobar; Ellis prefiere evaluar los actos y no el yo (págs. 269-271). El tercero separa intensidad y daño: un pesar muy fuerte puede ser saludable, mientras que la depresión o la vergüenza no lo son «prácticamente nunca» (págs. 284-285). Las demás herramientas llevan la idea a la emoción y a la acción: discutir por escrito, imaginar una adversidad, hacer algo tonto pero inofensivo y acercarse por pasos a lo que se teme (págs. 276-297). Hacen falta porque una frase racional puede saberse cierta y no sentirse. Según la teoría de los autores, se cree ligeramente en ella y suele creerse con fuerza en la exigencia (pág. 294).",
+      "whyItMattersToday": "Quizá ya sabe que un error en una presentación no lo define y, aun así, siente pánico antes de hablar. Ahí repetir la explicación sirve de poco. Conviene practicar: escribir, imaginar o hacer algo distinto.",
+      "keyPrinciples": [
+        "Los autores dicen que, tras las creencias irracionales y sus trastornos, hallará un «debería» «prácticamente siempre» (pág. 269). Se apoyan en su práctica clínica (pág. 267).",
+        "Reconocer un error no es condenarse. Restarle importancia tampoco ayuda: es probable que se esfuerce menos en corregirlo (págs. 271-272).",
+        "La vergüenza junta dos juicios: uno sobre el acto y otro sobre usted como persona total. El ejercicio busca conservar el primero y eliminar el segundo (pág. 288).",
+        "Las personas «rara vez cambian demasiado» si solo revisan sus ideas y no actúan también contra ellas (págs. 296-297).",
+        "Fuera del libro: en 33 estudios aleatorizados sobre fobias específicas, exponerse a lo temido tuvo efectos grandes frente a no recibir tratamiento (Wolitzky-Taylor y otros, 2008). Son tratamientos de esas fobias; no evalúan el ejercicio de la vergüenza ni la práctica por cuenta propia."
+      ],
+      "guidelines": [
+        "Ante un malestar, busque qué exige: a usted, a otra persona o a la vida (pág. 267). Si no encuentra nada, no lo fuerce.",
+        "Discuta la exigencia por escrito: si es correcta, por qué, qué pruebas tiene, qué es lo peor que puede pasar y qué cosas buenas podría hacer de todos modos (págs. 276-278).",
+        "Si sabe que algo es cierto pero no lo siente, dígase la idea racional con energía y póngala a prueba con preguntas difíciles (págs. 294 y 296).",
+        "Con la imaginación, cambie lo que se dice, no la escena (págs. 290-291).",
+        "Gradúe lo que teme: primero asista a una reunión; después, hable con una o dos personas (pág. 297)."
+      ],
+      "actionableKeys": [
+        "Durante una semana, dedique unos minutos al día a discutir por escrito una sola exigencia.",
+        "Haga un acto inofensivo que le dé un poco de vergüenza, como pasear con dos calcetines muy distintos a la vista, sin insultarse por dentro."
+      ],
+      "commonPitfalls": [
+        "Convertir el ejercicio de la vergüenza en provocación. Debe ser inocuo y no meterlo en problemas (pág. 288). Descarte un ejemplo del libro: decir a un extraño que acaba de salir de un hospital psiquiátrico (pág. 288). Refuerza un estigma y puede alarmar.",
+        "Imaginar a solas un abuso, un trauma o una crisis. El libro propone imaginar una de las peores cosas que podrían ocurrirle (pág. 289); este curso aconseja empezar por algo leve. Con ideas de suicidio, no haga el ejercicio: pida ayuda inmediata.",
+        "Quedarse en la relajación. Puede servir al principio, si después vuelve a la creencia (pág. 291). Tampoco convierta la discusión escrita en darle vueltas a lo mismo. Fuera del libro: en un ensayo con universitarios en riesgo, quienes rumiaban mucho y vivieron estrés tuvieron más síntomas depresivos con un cuaderno de este tipo que con otros dos (Haeffel, 2010). Es un solo estudio; si escribir lo empeora, pare y busque apoyo.",
+        "Castigarse para cumplir. El libro sugiere premios y penalizaciones, sin condenarse (págs. 293 y 297), pero son opcionales (pág. 279). El curso aconseja no usar como premio o castigo la comida ni las relaciones sexuales."
+      ],
+      "successCriteria": [
+        "Nombra la exigencia que hay tras un malestar propio y la discute con razones escritas.",
+        "Admite un error concreto sin disculparlo ni insultarse.",
+        "Repite una práctica segura varios días y anota qué cambió y qué no."
+      ],
+      "provenance": "book"
+    },
+    {
+      "stageNumber": 14,
+      "title": "Qué evidencia hay y cómo llegar a trastornarse menos",
+      "objective": "Distinguir qué respaldan los estudios que cita el libro y construir una filosofía propia que se pueda corregir.",
+      "chapterRef": "Capítulos 22 y 23 (págs. 299-312)",
+      "coreExplanation": "El capítulo 22 admite que muchas evidencias a favor de la TREC son todavía «anecdóticas en gran medida» (pág. 300). Después cita investigación: más de 250 estudios de TREC reunidos por Raymond DiGiuseppe y, aparte, alrededor de mil estudios clínicos sobre terapias cognitivo-conductuales que, según los autores, siguen su modelo (pág. 300). También resume un informe del National Advisory Mental Health Council, con conclusiones que a su juicio sustentan sus prácticas (págs. 301-302). El capítulo 23 pasa a la meta final: no solo alterarse menos hoy, sino ser «menos trastornable» (pág. 303). Eso significa alterarse rara vez, recuperarse antes y recaer menos (pág. 304). Para lograrlo proponen una filosofía racional profunda: preferencias en vez de exigencias, realismo, lógica, flexibilidad y ninguna condena (pág. 307). Se mantiene y se corrige trabajando. No ofrecen una respuesta final (pág. 304) ni prometen una vida libre de trastornos (pág. 311).",
+      "whyItMattersToday": "Muchos métodos se venden con testimonios. Saber qué se estudió, y en quiénes, le permite usar este sin fe ciega. Y tener dos o tres ideas ya pensadas puede servirle de apoyo en una mala semana.",
+      "keyPrinciples": [
+        "Un testimonio no equivale a un estudio con grupo de control. Según los autores, en casi todos esos estudios quienes recibieron TREC mejoraron significativamente más que los no tratados con ella (pág. 300).",
+        "El resumen del capítulo tiene límites: no da cifras de mejoría ni de recaídas y remite a otras publicaciones. Además, quien reunió los 250 estudios es directivo del Albert Ellis Institute (pág. 300).",
+        "El pensamiento positivo suele dar mejores resultados que el negativo, pero puede ser poco realista y tapar la exigencia de fondo (pág. 305).",
+        "El libro pide que no lo tome «como un evangelio» (pág. 304) y que experimente con sus sugerencias (pág. 308).",
+        "Fuera del libro: una revisión de 84 artículos halló beneficios de la TREC, sobre todo frente a no recibir tratamiento, y menores cuanto mejor era el estudio (David y otros, 2018). El primer autor figura como director de investigación del Albert Ellis Institute. No evalúa la lectura de este libro."
+      ],
+      "guidelines": [
+        "Cuando oiga que algo «funciona», pregunte: ¿son testimonios o estudios?, ¿comparado con qué?, ¿en quiénes?",
+        "Después de aliviarse, busque la exigencia que sigue debajo, incluso de una frase realista (pág. 306).",
+        "Escriba su filosofía en dos o tres frases. Compruebe que expresa preferencias, es realista y flexible, y sirve a sus metas y a las de su entorno (pág. 307).",
+        "Pruébela como un experimento e insista (pág. 307).",
+        "Corríjala cuando llegue una adversidad (pág. 311)."
+      ],
+      "actionableKeys": [
+        "Escriba una frase para cada frente: usted, los demás y las dificultades de la vida. Léalas antes de una situación difícil.",
+        "Elija una técnica del curso, úsela dos semanas y anote qué cambió, qué no y qué más pudo influir."
+      ],
+      "commonPitfalls": [
+        "Creer que esos estudios prueban que basta con leer. Los que describe el capítulo comparan grupos en terapia (pág. 300). Algunos clientes ya habían leído los libros y aun así les costó aprender por su cuenta; se beneficiaron de varias sesiones (pág. 312).",
+        "Tomar una recaída por un fracaso. El propio texto cuenta con ella: «seguiré cayendo a veces» (pág. 311).",
+        "Decir «no es terrible» a quien vive una desgracia. El libro acepta que un gran terremoto o una guerra pueden verse correctamente como algo catastrófico (pág. 310). Reconozca primero la gravedad. Quejarse o pedir ayuda no es una falta.",
+        "Descartar otros apoyos. Los autores recomiendan explorar la medicación, la rehabilitación, el entrenamiento en habilidades y la psicoterapia (pág. 312). Si toma medicación, no la cambie sin su médico."
+      ],
+      "successCriteria": [
+        "Explica qué son los 250 y los mil estudios, y qué no permiten concluir.",
+        "Tiene por escrito una filosofía propia hecha de preferencias, no de exigencias.",
+        "Ante una recaída, retoma la práctica o pide ayuda sin condenarse."
+      ],
+      "provenance": "book"
     }
   ],
   "methods": [
     {
       "id": "m1",
       "name": "Análisis y Disputa O-A-B-C",
-      "purpose": "Identificar y reemplazar las creencias irracionales que transforman adversidades reales en pánico, ira o depresión.",
-      "whenToUse": "Cada vez que experimente una emoción negativa intensa y prolongada (ansiedad, furia, depresión, vergüenza) o un impulso autodestructivo.",
-      "sourceRef": "Capítulos 2, 4, 9 y 12 (págs. 32-34, 50-51, 119-124, 173-174)",
+      "purpose": "Encontrar la exigencia que agrava su reacción ante una adversidad, cuestionarla y elegir una respuesta útil.",
+      "whenToUse": "Cuando una ansiedad, una ira, una culpa o un abatimiento sean intensos o duren, y ya esté a salvo. Si hay violencia o peligro, protéjase primero. Si piensa en hacerse daño, busque ayuda inmediata: este ejercicio no basta.",
+      "sourceRef": "Capítulos 2, 6, 12 y 20 (págs. 32-34, 68, 173-174 y 277)",
       "steps": [
         {
           "order": 1,
-          "action": "Identificar C (Consecuencia malsana)",
-          "detail": "Nombre con honestidad la emoción destructiva (depresión, ira, pánico, culpa) y la conducta que la acompaña (evitar, gritar, beber, rumiar).",
+          "action": "Identificar C (Consecuencia)",
+          "detail": "Nombre lo que siente y lo que hizo o quiso hacer. El pesar y la decepción son saludables; el horror, la depresión o la ira que lo llevan a perjudicarse son malsanos (págs. 33-34).",
           "example": "Ira intensa y ganas de enviar un correo sarcástico a un colega."
         },
         {
           "order": 2,
-          "action": "Describir A (Adversidad objetiva) y O (Objetivo frustrado)",
-          "detail": "Redacte el hecho concreto sin interpretaciones ni exageraciones, y aclare qué objetivo o valor propio se vio bloqueado.",
-          "example": "O: sacar adelante el proyecto con reconocimiento justo. A: mi colega se atribuyó parte de mi trabajo en la reunión."
+          "action": "Describir A (Adversidad) y O (Objetivo frustrado)",
+          "detail": "Escriba qué ocurrió, sin interpretarlo, y qué objetivo suyo quedó bloqueado. A también puede ser un pensamiento (pág. 32).",
+          "example": "O: que se reconozca mi trabajo. A: en la reunión, mi colega presentó como suya una parte que hice yo."
         },
         {
           "order": 3,
           "action": "Detectar IB (Creencia Irracional en B)",
-          "detail": "Busque las exigencias absolutistas («debería», «tiene que»), la terribilización («es horrible», «no lo soporto») o la condena global («es una escoria»).",
-          "example": "«¡No debería haber hecho eso! Es un ser despreciable y no puedo soportar esta injusticia»."
+          "detail": "Entre A y C está lo que se dijo (pág. 174). Busque la exigencia de que algo no ocurra en absoluto: «nunca debería», «sería absolutamente terrible», «no puedo soportar» (pág. 33).",
+          "example": "«¡Nunca debería haber hecho eso! Es un ser despreciable y no puedo soportarlo»."
         },
         {
           "order": 4,
-          "action": "Debatir y cuestionar la IB con lógica y evidencia",
-          "detail": "Pregúntese: ¿Dónde está escrito que no debería ocurrir? ¿Qué lo hace literalmente «terrible» en lugar de muy molesto? ¿Condenarlo resuelve el problema?",
-          "example": "«No existe ley universal que le impida actuar mal; es muy desagradable y poco ético, pero puedo soportarlo y poner límites»."
+          "action": "Debatir y cuestionar la IB",
+          "detail": "Admita lo que el hecho tiene de malo y pregunte qué lo convierte en horrible (pág. 68). Pregunte también si existe alguna evidencia de que su exigencia sea cierta (pág. 277).",
+          "example": "«Fue injusto y me perjudica. Pero nada prueba que él tuviera que actuar bien, y un acto injusto no lo define por entero»."
         },
         {
           "order": 5,
-          "action": "Formular RB (Creencia Racional) y ejecutar acción saludable",
-          "detail": "Sustituya la exigencia por una preferencia firme y pase a una conducta orientada a proteger sus objetivos.",
-          "example": "«Me disgusta mucho su conducta; hablaré con él con firmeza y documentaré mis entregas por escrito»."
+          "action": "Formular RB (Creencia Racional) y actuar",
+          "detail": "Exprese la misma idea como deseo o preferencia (pág. 33). Después haga algo por su objetivo, como esforzarse para que lo traten de forma justa (pág. 34).",
+          "example": "«Me disgusta mucho lo que hizo. Hablaré con él, pediré que se corrija y documentaré mis entregas»."
         }
       ],
       "claimIds": [
@@ -961,33 +1276,45 @@
     {
       "id": "m2",
       "name": "Desgeneralización Semántica del Diálogo Interno",
-      "purpose": "Eliminar absolutos, etiquetas globales y atribuciones falsas de causa que distorsionan la realidad y disparan el malestar.",
-      "whenToUse": "Cuando se descubra usando palabras como «siempre», «nunca», «imposible», «necesito», «es terrible», «soy un…» o «tú me haces sentir…».",
-      "sourceRef": "Introducción a la 3ª edición y Capítulos 1 y 11 (págs. 15-18, 22, 153)",
+      "purpose": "Cambiar frases absolutas sobre usted, los demás o lo que ocurre por otras que conservan el hecho, la dificultad o el deseo sin exagerarlos.",
+      "whenToUse": "Cuando se descubra diciendo «siempre», «imposible», «necesito», «es terrible», «soy un…» o «tú haces que me enfade». No lo use para restar importancia a un maltrato, un peligro o una pérdida reciente.",
+      "sourceRef": "Introducción a la 3ª edición y Capítulo 1 (págs. 15-18 y 22)",
       "steps": [
         {
           "order": 1,
-          "action": "Capturar la frase absolutista exacta",
-          "detail": "Anote literalmente lo que acaba de decirse en su cabeza sin suavizarlo.",
-          "example": "«No puedo dejar de preocuparme; soy un inútil por equivocarme así»."
+          "action": "Anotar la frase exacta",
+          "detail": "Escriba lo que se dijo, tal como le vino a la cabeza, sin suavizarlo. Subraye las palabras absolutas (síntesis del curso).",
+          "example": "«Siempre lo estropeo todo. Soy un inútil. No puedo dejar de preocuparme»."
         },
         {
           "order": 2,
-          "action": "Reemplazar el verbo «ser» global por conductas situadas en el tiempo",
-          "detail": "Inspirándose en Korzybski y el E-prime, cambie identidades fijas por acciones pasadas o actuales modificables.",
-          "example": "Cambiar «soy un inútil» por «actué de forma incompetente en esta tarea específica»."
+          "action": "Poner la frecuencia real",
+          "detail": "Cambie «siempre» por lo que de verdad ocurre. Los autores pasan de «siempre meto la pata» a «a menudo meto la pata» (pág. 16).",
+          "example": "«Este mes me equivoqué en dos informes de ocho»."
         },
         {
           "order": 3,
-          "action": "Sustituir imposibilidades y necesidades por dificultad y deseo",
-          "detail": "Traduzca «no puedo» por «hasta ahora no lo he logrado», «imposible» por «muy difícil», y «necesito» por «quiero mucho».",
-          "example": "«Me resulta muy difícil dejar de preocuparme, pero hasta ahora no he practicado lo suficiente para lograrlo»."
+          "action": "Separar la conducta de la persona",
+          "detail": "Diga qué hizo, no qué «es». Reconozca el error si lo hubo: actuar mal no lo convierte en alguien despreciable (pág. 16). Los autores usaron para esto el E-prime, un lenguaje sin el verbo «ser»; ayudó a bastantes lectores, pero no evita todas las generalizaciones y volvía torpe el texto (pág. 18).",
+          "example": "«Envié el informe sin revisarlo» en lugar de «soy un inútil»."
         },
         {
           "order": 4,
-          "action": "Recuperar la agencia emocional en el lenguaje",
-          "detail": "Cambie «eso me pone ansioso» o «tú me enfadas» por «yo me pongo ansioso con eso» o «yo me enfado con tu conducta».",
-          "example": "«Yo me estoy enfadando al exigirme que mi socio no cometa errores»."
+          "action": "Cambiar lo imposible, lo terrible y lo necesario",
+          "detail": "Pase de «no puedo» a «hasta ahora no lo he conseguido»; de «imposible» a «muy difícil»; de «espantoso» a «un grave inconveniente»; de «necesito» a «quiero mucho» (págs. 16-17).",
+          "example": "«Me cuesta mucho dejar de preocuparme y hasta ahora no lo he conseguido. Quiero hacerlo mejor»."
+        },
+        {
+          "order": 5,
+          "action": "Reconocer su parte en la emoción",
+          "detail": "Cambie «eso me pone ansioso» por «yo me pongo ansioso con eso», y «tú haces que me enfade» por «yo me enfado con tu comportamiento» (pág. 17).",
+          "example": "«Yo me enfado cuando mi socio llega tarde. Voy a pedirle que avise»."
+        },
+        {
+          "order": 6,
+          "action": "Comprobar que la frase nueva es cierta",
+          "detail": "Léala en voz alta. Si suena a consuelo o esconde un problema real, corríjala. Termine con algo que pueda hacer (síntesis del curso).",
+          "example": "«Me equivoqué en dos informes. Mañana reservo veinte minutos para revisar el siguiente»."
         }
       ],
       "claimIds": [
@@ -999,27 +1326,33 @@
     {
       "id": "m3",
       "name": "Protocolo de las Tres Introspecciones",
-      "purpose": "Superar bloqueos antiguos y conductas neuróticas arraigadas pasando de la comprensión intelectual a la reeducación activa.",
-      "whenToUse": "Ante problemas crónicos en los que usted «ya sabe por qué le pasa» pero sigue repitiendo el mismo patrón año tras año.",
-      "sourceRef": "Capítulos 6 y 12 (págs. 69-71, 75-76, 177)",
+      "purpose": "Pasar de entender un problema antiguo a trabajar la creencia que hoy lo mantiene y a actuar de otro modo.",
+      "whenToUse": "Cuando ya sabe por qué le pasa algo y aun así lo repite. Si hay un trauma, violencia o un malestar intenso, hágalo con un profesional y no por su cuenta.",
+      "sourceRef": "Capítulos 6 y 12 (págs. 69-71, 75-76 y 177)",
       "steps": [
         {
           "order": 1,
-          "action": "Aplicar Introspección núm. 1 (Diagnóstico cognitivo)",
-          "detail": "Identifique la creencia irracional concreta que subyace al problema, más allá de los síntomas superficiales o eventos pasados.",
-          "example": "«No dejo la carrera porque las asignaturas sean difíciles, sino porque creo que sería un fracaso intolerable no ser excelente»."
+          "action": "Introspección núm. 1: qué me pasa y qué lo precedió",
+          "detail": "Nombre el problema y los hechos que vinieron antes. No se quede en algo vago como «no tengo confianza»: busque la frase concreta que hay debajo. A Naomi le faltaba ver esa frase con claridad (pág. 70).",
+          "example": "«Evito presentar mis propuestas. Un jefe se burló de una hace años y me digo: si se ríen otra vez, quedará claro que no valgo»."
         },
         {
           "order": 2,
-          "action": "Aplicar Introspección núm. 2 (Responsabilidad del mantenimiento actual)",
-          "detail": "Reconozca que esa creencia solo sigue viva hoy porque usted continúa repitiéndosela y actuando como si fuera cierta.",
-          "example": "«Sigo sintiéndome incapaz hoy porque cada semana me repito la vieja crítica de mi familia sin cuestionarla»."
+          "action": "Introspección núm. 2: cómo la mantengo hoy",
+          "detail": "Vea que la creencia sigue ahí en gran medida porque usted se la repite, a veces sin notarlo (págs. 70-71). Es una observación, no un reproche: usted no eligió lo que le hicieron.",
+          "example": "«Aquel jefe ya no está. Soy yo quien se repite la frase antes de cada reunión y luego se calla»."
         },
         {
           "order": 3,
-          "action": "Aplicar Introspección núm. 3 (Entrenamiento conductual y cognitivo persistente)",
-          "detail": "Diseñe acciones deliberadas y repetitivas que contradigan la creencia irracional, sabiendo que el cambio exige práctica constante.",
-          "example": "«Debatiré esa creencia cada mañana y me presentaré al examen asumiendo el riesgo de sacar una nota imperfecta»."
+          "action": "Introspección núm. 3: decidir cambiarla",
+          "detail": "Convénzase de que le conviene cambiar esa creencia de forma firme y persistente, y discútala: ¿qué la hace cierta?, ¿qué es desagradable y qué es solo «horrible» porque usted lo define así? (págs. 71 y 76).",
+          "example": "«Que se rían sería desagradable. No probaría nada sobre lo que valgo. Me gustaría que les interese, pero no tiene que gustarles a todos»."
+        },
+        {
+          "order": 4,
+          "action": "Actuar en contra de la creencia y repetir",
+          "detail": "Elija una conducta segura que la contradiga y practíquela. Tomar la resolución no suele bastar: los autores piden trabajo y práctica, como al aprender piano (pág. 177).",
+          "example": "«El martes presentaré una propuesta de cinco minutos. La semana siguiente, otra, salga como salga la primera»."
         }
       ],
       "claimIds": [
@@ -1031,33 +1364,33 @@
     {
       "id": "m4",
       "name": "Práctica de Aceptación Incondicional y Desenganche del Ego",
-      "purpose": "Proteger la estabilidad emocional frente al rechazo y al fracaso evaluando únicamente conductas, nunca la valía global del ser humano.",
-      "whenToUse": "Ante críticas duras, rupturas afectivas, fracasos profesionales o episodios de síndrome del impostor y perfeccionismo.",
-      "sourceRef": "Capítulos 10 y 11 (págs. 144-149, 159-163)",
+      "purpose": "Afrontar el rechazo, la crítica y el fracaso juzgando lo que hizo, sin poner nota a su persona.",
+      "whenToUse": "Tras una crítica, un rechazo, un error o un éxito que lo lleve a creerse superior. Si hay maltrato o peligro, primero protéjase. Si está muy abatido o piensa en hacerse daño, busque ayuda profesional o urgente.",
+      "sourceRef": "Capítulos 10 y 11 (págs. 135, 140, 145-149, 153 y 160)",
       "steps": [
         {
           "order": 1,
-          "action": "Separar al actor de la actuación",
-          "detail": "Califique el resultado o la conducta con precisión («esto salió mal», «puedo mejorar X»), prohibiendo cualquier calificación global de su persona.",
-          "example": "«Mi presentación tuvo poca estructura, pero eso no me convierte en un mal profesional ni en una persona indigna»."
+          "action": "Separar lo que hizo de quien es",
+          "detail": "Describa el resultado con precisión y diga qué corregiría. Reconozca el fracaso, pero no se evalúe a sí mismo en función de él (pág. 160). Si otros lo llaman inútil por un defecto, generalizan en exceso (pág. 135).",
+          "example": "«Mi presentación tuvo poca estructura. La próxima vez haré un guion. Eso no me convierte en un inútil»."
         },
         {
           "order": 2,
-          "action": "Abandonar tanto la autocondena como el orgullo condicional",
-          "detail": "Evite decirse «valgo mucho porque triunfé hoy», ya que esa misma regla le condenará mañana cuando falle.",
-          "example": "Cambiar «me gusto a mí mismo por hacerlo tan bien» por «me gusta haberlo hecho bien»."
+          "action": "Soltar también el orgullo condicional",
+          "detail": "Disfrute del acierto sin usarlo como prueba de que vale más. Si hoy se considera valioso por acertar, mañana tenderá a considerarse poco valioso por equivocarse (pág. 146). Los autores llaman «falso orgullo» a creer que se vale solo por conseguir algo (pág. 153).",
+          "example": "Cambie «valgo mucho porque lo hice bien» por «me gusta haberlo hecho bien»."
         },
         {
           "order": 3,
-          "action": "Reafirmar la elección de existir y disfrutar",
-          "detail": "Recuerde las premisas mínimas: usted existe, puede reducir el dolor e incrementar el placer, y elige aceptar su humanidad falible.",
-          "example": "«Soy un ser humano falible; acepto mis límites mortales y elijo aprender de este tropiezo para disfrutar mejor de mi vida»."
+          "action": "Aceptarse sin poner condiciones",
+          "detail": "Acéptese porque está vivo y decide hacerlo, no por sus méritos ni por agradar. Recuerde que puede reducir el dolor y aumentar el placer hasta cierto punto (pág. 148). Aceptarse incluye los actos equivocados y usar esa experiencia para conducirse mejor (pág. 149).",
+          "example": "«Me equivoqué, como cualquier ser humano. Me acepto y voy a reparar lo que pueda»."
         },
         {
           "order": 4,
-          "action": "Redirigir la energía hacia intereses externos",
-          "detail": "Deje de vigilar su ego y absórbase en una tarea creativa, un servicio útil o el disfrute genuino de una relación.",
-          "example": "Centrarse en el placer compartido con la pareja o en la curiosidad por el proyecto en vez de vigilar si «da la talla»."
+          "action": "Volver a algo que le importe",
+          "detail": "Dedique su atención a una persona, una tarea o una idea fuera de usted. Según los autores, así tenderá a necesitar menos la aprobación ajena (pág. 140). Céntrese en amar más que en ganarse el amor (pág. 145).",
+          "example": "Después de escribir lo que corregirá, llame a un amigo para saber cómo está o retome un proyecto que le interese, sin comprobar si «da la talla»."
         }
       ],
       "claimIds": [
@@ -1069,37 +1402,254 @@
     {
       "id": "m5",
       "name": "Protocolo Anti-Frustración y Serenidad Activa",
-      "purpose": "Responder con eficacia a contratiempos, injusticias y dolores físicos sin caer en depresión, rabia ni victimismo.",
-      "whenToUse": "Frente a pérdidas irrevocables, tratos injustos, bloqueos externos o malestares físicos persistentes.",
+      "purpose": "Responder a contratiempos, injusticias y molestias cambiando lo que se pueda y aceptando lo inevitable, sin añadirse un segundo disgusto.",
+      "whenToUse": "Ante bloqueos, tratos injustos o molestias que no ponen en riesgo su seguridad. No es para aguantar maltrato: ahí van primero la protección y la ayuda. En un duelo reciente, no se apure. Consulte al médico por un dolor fuerte o persistente.",
       "sourceRef": "Capítulo 13 (págs. 186-189)",
       "steps": [
         {
           "order": 1,
           "action": "Verificar si el obstáculo es real o autodefinido",
-          "detail": "Examine si la barrera existe realmente en el entorno o si la está magnificando por miedo al fracaso o perfeccionismo.",
-          "example": "Revisar si la oposición de un familiar realmente le impide cambiar de carrera o si la usa como excusa ante el miedo a fallar."
+          "detail": "Determine si el problema es verdaderamente inusual o si usted lo está definiendo así (pág. 186).",
+          "example": "¿La oposición de mi familia me impide cambiar de carrera, o me resulta más fácil culparla que arriesgarme a fallar?"
         },
         {
           "order": 2,
           "action": "Bifurcar entre lo modificable y lo inevitable",
-          "detail": "Si puede cambiarlo, diseñe un plan de acción decidido; si es verdaderamente inevitable, practique la aceptación con dignidad y elegancia.",
-          "example": "Aceptar una pérdida irreversible con tristeza digna, mientras actúa con coraje para reestructurar sus hábitos actuales."
+          "detail": "Enfréntese a las frustraciones que pueda reducir o eliminar. Acepte lo inevitable solo cuando realmente lo sea (pág. 187).",
+          "example": "Cancelaron mi proyecto y la decisión es firme. Puedo pedir las razones y proponer otro para el próximo trimestre."
         },
         {
           "order": 3,
-          "action": "Desactivar el segundo trastorno (disgustarse por estar disgustado)",
-          "detail": "Acepte que la frustración es normal en la vida humana y renuncie a la exigencia de no sentirla nunca.",
-          "example": "«No me gusta estar frustrado, pero no añadiré la exigencia de que no debería sentirme así»."
+          "action": "Aceptar sin fingir que le gusta",
+          "detail": "Si no parece haber forma de cambiarlo, acéptelo con dignidad, no con acritud ni desesperación (pág. 186). Puede seguir sintiéndose apesadumbrado o decepcionado (pág. 187).",
+          "example": "«Lamento mucho perder ese proyecto. No lo elegí, y puedo seguir trabajando»."
         },
         {
           "order": 4,
-          "action": "Aplicar distracción deliberada solo ante dolor físico o esperas inevitables",
-          "detail": "Ante dolor físico no mitigable, enfoque la mente en fantasías agradables o actividades absorbentes, sin usar la distracción como excusa para no cambiar creencias irracionales.",
-          "example": "Componer ideas o recordar momentos placenteros durante un procedimiento dental doloroso."
+          "action": "Desactivar el segundo trastorno (disgustarse por estar disgustado)",
+          "detail": "Recuerde que las frustraciones son parte normal de la vida y no se exija dejar de sentirlas. Así evita tener dos dificultades en vez de una (pág. 187).",
+          "example": "«No me gusta estar frustrado, pero no hay ninguna regla que me obligue a estar bien hoy»."
+        },
+        {
+          "order": 5,
+          "action": "Usar la distracción con medida",
+          "detail": "Ante un dolor físico que no se puede aliviar, piense en algo placentero o haga otra actividad (pág. 188). No la use en lugar de trabajar sus creencias irracionales (pág. 189).",
+          "example": "Recordar un paseo agradable durante una limpieza dental molesta."
         }
       ],
       "claimIds": [
         "cl8"
+      ],
+      "provenance": "book"
+    },
+    {
+      "id": "m6",
+      "name": "Afrontar el Miedo: Peligro Real o Temor Exagerado",
+      "purpose": "Decidir si un miedo pide protegerse o practicar, y dar el paso que corresponde a cada caso.",
+      "whenToUse": "Cuando evite algo por miedo o no deje de preocuparse. Con pánico intenso, un trauma o un miedo que limita su vida, hágalo con un profesional. Si está en peligro ahora, no siga los pasos: póngase a salvo y pida ayuda.",
+      "sourceRef": "Capítulos 15 y 21 (págs. 206, 216-220 y 297)",
+      "steps": [
+        {
+          "order": 1,
+          "action": "Comprobar si el peligro es real",
+          "detail": "Determine si la situación supone verdaderamente un dolor o una lesión (pág. 206). Cuente también como peligro real una pérdida grave (pág. 207).",
+          "example": "Viajar con los frenos averiados es un peligro. Hablar en una reunión es incómodo, pero no me lesiona."
+        },
+        {
+          "order": 2,
+          "action": "Si es real, reducirlo",
+          "detail": "Reduzca el peligro por todos los medios. Los autores aconsejan aceptarlo solo si no puede reducirlo o si evitarlo resulta peor que arriesgarse (pág. 217).",
+          "example": "No subo al auto hasta que reparen los frenos."
+        },
+        {
+          "order": 3,
+          "action": "Decidir si conviene seguir",
+          "detail": "Continúe solo si la situación es segura y lo que queda es un temor exagerado. Nunca practique acercándose a alguien violento o que lo maltrató: ese miedo lo protege (síntesis del curso).",
+          "example": "La reunión es segura y nadie me amenaza: puedo practicar."
+        },
+        {
+          "order": 4,
+          "action": "Discutir la creencia que agranda el temor",
+          "detail": "Busque «sería horroroso si...» y pregúntese si realmente lo sería o si resultaría inconveniente, fastidioso o desafortunado (pág. 216).",
+          "example": "«Si me trabo, será incómodo. Puedo hacer una pausa y continuar»."
+        },
+        {
+          "order": 5,
+          "action": "Hacer varias veces lo que teme",
+          "detail": "Empiece por una tarea sencilla y avance por grados (pág. 297). Repítala mientras se dice ideas racionales; según los autores, así se generará menos pánico (pág. 217).",
+          "example": "Hago una pregunta en tres reuniones; después, presento un tema de dos minutos."
+        },
+        {
+          "order": 6,
+          "action": "Retomarlo si el temor vuelve",
+          "detail": "No se avergüence de seguir teniendo ansiedad (pág. 219). Acepte que el temor regrese y trabájelo de nuevo; en la mayoría de los casos podrá hacer que se desvanezca (págs. 219-220).",
+          "example": "«Volví a ponerme nervioso. Retomo el paso anterior sin insultarme»."
+        }
+      ],
+      "claimIds": [],
+      "provenance": "book"
+    },
+    {
+      "id": "m7",
+      "name": "Plan de Autodisciplina para Empezar y Sostener",
+      "purpose": "Pasar de aplazar una tarea que le importa a hacerla con regularidad, sin caer en la rigidez.",
+      "whenToUse": "Cuando pospone algo que usted quiere o necesita hacer. No basta si la falta de interés abarca casi todo o persiste: puede ser depresión y conviene consultar a un profesional.",
+      "sourceRef": "Capítulos 16 y 19 (págs. 226-227 y 260-262)",
+      "steps": [
+        {
+          "order": 1,
+          "action": "Elegir una meta propia",
+          "detail": "Compruebe que la meta es necesaria para usted o deseable para su felicidad, y que no la persigue solo porque otros lo esperan (pág. 226).",
+          "example": "«Quiero terminar el curso de inglés para poder hablar con mis nietos»."
+        },
+        {
+          "order": 2,
+          "action": "Descubrir la frase que lo frena",
+          "detail": "Anote lo que se dice al aplazar. Puede ser «no creo que pueda disciplinarme» o la idea de que sería terrible arriesgarse y fracasar (págs. 226 y 262).",
+          "example": "«A mi edad ya no aprendo; si voy a clase, haré el ridículo»."
+        },
+        {
+          "order": 3,
+          "action": "Responderle con una idea que ayude a actuar",
+          "detail": "Discuta la frase con firmeza y cámbiela por otra que reconozca la dificultad sin declararlo incapaz (págs. 226 y 262).",
+          "example": "«Me cuesta y cometeré errores, pero puedo estudiar un rato hoy»."
+        },
+        {
+          "order": 4,
+          "action": "Fijar un mínimo diario y submetas",
+          "detail": "Establezca un programa regular y divida el proyecto en fases, con una cantidad mínima al día (pág. 227).",
+          "example": "Quince minutos después del desayuno; la primera submeta es terminar la unidad 1."
+        },
+        {
+          "order": 5,
+          "action": "Dar el impulso inicial y repetir",
+          "detail": "Cuente con que al principio le costará y ponga un esfuerzo extra. Repita la acción hasta que le resulte más fácil (págs. 227 y 262).",
+          "example": "Abrir el cuaderno a la hora fijada aunque no tenga ganas, y empezar por un ejercicio."
+        },
+        {
+          "order": 6,
+          "action": "Recompensarse después",
+          "detail": "Permítase algo que disfrute solo cuando haya cumplido la parte prevista (pág. 227).",
+          "example": "Ver un capítulo de la serie después de los quince minutos, no antes."
+        },
+        {
+          "order": 7,
+          "action": "Revisar sin castigarse",
+          "detail": "Cada semana, mire qué funcionó. Si falló, reduzca el mínimo o cambie la hora, y retome el plan sin insultarse (síntesis del curso).",
+          "example": "«Fallé tres días porque salí temprano; esta semana estudiaré al volver»."
+        },
+        {
+          "order": 8,
+          "action": "Vigilar el exceso",
+          "detail": "No haga la tarea más difícil para que parezca más «noble» ni siga las reglas con rigidez: también eso puede sabotear sus objetivos (pág. 227).",
+          "example": "Mantener los quince minutos y el domingo libre, en vez de pasar de golpe a dos horas."
+        }
+      ],
+      "claimIds": [],
+      "provenance": "book"
+    },
+    {
+      "id": "m8",
+      "name": "Imaginación racional emotiva",
+      "purpose": "Practicar en la imaginación una adversidad y cambiar una emoción malsana, como el pánico o la ira, por otra negativa pero saludable, como la decepción o el disgusto.",
+      "whenToUse": "Cuando una misma situación, real o posible, le provoca una y otra vez pánico, ira o desprecio de sí mismo. No la use a solas con recuerdos de abuso o trauma, en una crisis o con ideas de suicidio: ahí hace falta un profesional. Si el malestar crece o no cede, pare y busque apoyo.",
+      "sourceRef": "Capítulos 17 y 21 (págs. 242 y 288-293)",
+      "steps": [
+        {
+          "order": 1,
+          "action": "Elegir una adversidad leve",
+          "detail": "Tome una situación concreta que le moleste sin desbordarlo. El libro propone imaginar una de las peores cosas que podrían ocurrirle; empezar por algo leve es una prudencia añadida (síntesis del curso).",
+          "example": "Presentar un informe y que un colega señale un error delante de todos."
+        },
+        {
+          "order": 2,
+          "action": "Imaginarla con viveza",
+          "detail": "Vea la escena y los problemas que le traería (pág. 289).",
+          "example": "La sala, la cifra equivocada en la pantalla, el silencio y la corrección que tendrá que enviar."
+        },
+        {
+          "order": 3,
+          "action": "Dejar que surja la emoción",
+          "detail": "Sienta lo que aparezca de forma espontánea, no lo que cree que debería sentir. Manténgalo uno o dos minutos (págs. 289-290).",
+          "example": "Esperaba enfado, pero aparece vergüenza y ganas de esconderse."
+        },
+        {
+          "order": 4,
+          "action": "Elegir la emoción saludable",
+          "detail": "Decida qué emoción negativa pondrá en su lugar: pesar, decepción, preocupación, frustración o tristeza (pág. 290).",
+          "example": "Decepción por el error, en lugar de desprecio por sí mismo."
+        },
+        {
+          "order": 5,
+          "action": "Cambiar lo que se dice, no la escena",
+          "detail": "Mantenga igual la imagen, sin suavizarla ni justificarla. Dígase con decisión, varias veces, una creencia racional que compita con la exigencia (págs. 290-291).",
+          "example": "«Preferiría no haberme equivocado, pero no hay ley que me obligue a acertar siempre. Me equivoqué en una cifra; puedo corregirla»."
+        },
+        {
+          "order": 6,
+          "action": "Insistir hasta sentirla",
+          "detail": "Siga hasta sentir de verdad la emoción elegida, no solo pensarla. Los autores dicen que, bien hecho, el cambio puede darse en pocos minutos (pág. 292).",
+          "example": "La escena sigue siendo incómoda, pero ya siente decepción y piensa en cómo corregir la cifra."
+        },
+        {
+          "order": 7,
+          "action": "Repetir a diario",
+          "detail": "Hágala al menos una vez al día durante varias semanas para una misma emoción; los autores hablan de unos treinta días seguidos (pág. 293).",
+          "example": "Cinco minutos cada mañana con la misma escena, y una nota breve de lo que sintió."
+        }
+      ],
+      "claimIds": [
+        "cl1",
+        "cl3"
+      ],
+      "provenance": "book"
+    },
+    {
+      "id": "m9",
+      "name": "Ejercicio de ataque a la vergüenza",
+      "purpose": "Hacer en público algo tonto pero inofensivo para practicar una distinción: un acto puede ser ridículo sin que usted sea despreciable.",
+      "whenToUse": "Cuando evita cosas inofensivas por miedo a quedar en ridículo o se desprecia por torpezas pequeñas. No sirve para actos que dañen, engañen o incomoden a otros. Si el miedo a los demás limita mucho su vida, trabájelo con un profesional.",
+      "sourceRef": "Capítulo 21 (págs. 287-288)",
+      "steps": [
+        {
+          "order": 1,
+          "action": "Elegir algo que le dé vergüenza",
+          "detail": "Escoja a propósito un acto que considere vergonzoso y que normalmente evitaría (pág. 288).",
+          "example": "Pasear por un parque con un sombrero muy llamativo."
+        },
+        {
+          "order": 2,
+          "action": "Comprobar que sea inocuo",
+          "detail": "No debe molestar demasiado a los demás ni meterlo en problemas (pág. 288).",
+          "example": "El sombrero no estorba a nadie y el parque es un lugar abierto."
+        },
+        {
+          "order": 3,
+          "action": "Pasar un filtro más estricto",
+          "detail": "Descártelo si es ilegal, si ocurre en el trabajo o puede afectarlo, si engaña o asusta a alguien, si exige la participación de un desconocido o si se burla de un grupo (síntesis del curso).",
+          "example": "Descarta gritar la hora en un supermercado, porque molestaría a otros, y conserva el paseo."
+        },
+        {
+          "order": 4,
+          "action": "Preparar la frase racional",
+          "detail": "Escriba antes qué se dirá para juzgar el acto sin condenarse (síntesis del curso).",
+          "example": "«Este sombrero es ridículo y quizá alguien se ría. Eso no me hace ridículo como persona»."
+        },
+        {
+          "order": 5,
+          "action": "Hacerlo sin menospreciarse",
+          "detail": "Mientras actúa, trabaje sus pensamientos y emociones para no sentirse excesivamente humillado. La meta no es sentir cero vergüenza (pág. 288).",
+          "example": "Camina quince minutos, nota el calor en la cara y se repite la frase."
+        },
+        {
+          "order": 6,
+          "action": "Insistir y comprobar si le sirve",
+          "detail": "A la mayoría le costó al principio, según los autores, y la mayoría de quienes insistieron se benefició; no citan un estudio. Vea usted en qué medida le ayuda (pág. 288).",
+          "example": "Lo repite tres veces en dos semanas y anota cuánto se insultó por dentro cada vez."
+        }
+      ],
+      "claimIds": [
+        "cl6"
       ],
       "provenance": "book"
     }
@@ -1211,6 +1761,90 @@
       "context": "Apertura del capítulo sobre la Creencia Irracional núm. 3 y el paso de la condena a la responsabilidad.",
       "appliedMeaning": "Sustituir el juicio moralista global por análisis de errores y acuerdos de futuro desactiva gran parte del sufrimiento personal y de pareja.",
       "relatedStageNumber": 7,
+      "verifiedInSource": true,
+      "provenance": "book",
+      "verificationStatus": "supported"
+    },
+    {
+      "id": "qcap08",
+      "quote": "Cuanto más haga las cosas que teme absurdamente, al tiempo que contradice esa ansiedad autoimpuesta, menos pánico se generará",
+      "locationRef": "Cap. 15 · pág. 217",
+      "pageNumber": 217,
+      "context": "Los autores ponen el ejemplo de alguien que se pone muy ansioso al subir al autobús: le proponen discutir sus ideas y subir una y otra vez.",
+      "appliedMeaning": "Practique lo que evita solo si es seguro, y revise a la vez lo que se dice. La palabra «absurdamente» importa: no vale para peligros reales.",
+      "relatedStageNumber": 8,
+      "verifiedInSource": true,
+      "provenance": "book",
+      "verificationStatus": "supported"
+    },
+    {
+      "id": "qcap09",
+      "quote": "La esperanza parece un sentimiento muy hermoso, pero no lo suficientemente firme",
+      "locationRef": "Cap. 16 · p. 232",
+      "pageNumber": 232,
+      "context": "Ellis responde a Brian, que dice esperar ponerse por fin a trabajar en su tesis.",
+      "appliedMeaning": "Convierta el «espero hacerlo» en una acción concreta con día y hora.",
+      "relatedStageNumber": 9,
+      "verifiedInSource": true,
+      "provenance": "book",
+      "verificationStatus": "supported"
+    },
+    {
+      "id": "qcap10",
+      "quote": "Usted puede cambiar hasta cierto punto su naturaleza, a pesar de sus viejos y enraizados hábitos",
+      "locationRef": "Cap. 17 · p. 236",
+      "pageNumber": 236,
+      "context": "Resumen de los autores tras explicar por qué el pasado influye sin ser decisivo.",
+      "appliedMeaning": "Busque un cambio posible y gradual en una conducta concreta, no convertirse en otra persona.",
+      "relatedStageNumber": 10,
+      "verifiedInSource": true,
+      "provenance": "book",
+      "verificationStatus": "supported"
+    },
+    {
+      "id": "qcap11",
+      "quote": "Rechace firmemente, si así lo desea, sus comportamientos saboteadores, pero no les rechace a ellos.",
+      "locationRef": "Cap. 18 · p. 254",
+      "pageNumber": 254,
+      "context": "Segunda de las normas generales del capítulo, sobre cómo ayudar a otros a cambiar.",
+      "appliedMeaning": "Hable de la conducta concreta que no acepta y evite calificar a la persona entera. Si hay maltrato, póngase a salvo primero.",
+      "relatedStageNumber": 11,
+      "verifiedInSource": true,
+      "provenance": "book",
+      "verificationStatus": "supported"
+    },
+    {
+      "id": "qcap12",
+      "quote": "La inercia tiene la tendencia de alimentarse a sí misma.",
+      "locationRef": "Cap. 19 · p. 260",
+      "pageNumber": 260,
+      "context": "Último de los motivos por los que los autores consideran irracional buscar la felicidad en la inactividad.",
+      "appliedMeaning": "Si lleva tiempo sin hacer algo que quería hacer, empiece por un rato corto. Si la apatía abarca casi todo, consulte.",
+      "relatedStageNumber": 12,
+      "verifiedInSource": true,
+      "provenance": "book",
+      "verificationStatus": "supported"
+    },
+    {
+      "id": "qcap13",
+      "quote": "La evaluación y la medida de sus comportamientos siguen siendo importantes. Pero elimina las evaluaciones y las medidas de su yo",
+      "locationRef": "Cap. 20 · p. 271",
+      "pageNumber": 271,
+      "context": "Ellis corrige su enseñanza anterior, que basaba el valor de la persona en el hecho de existir, y propone no evaluar el yo en absoluto.",
+      "appliedMeaning": "Revise con rigor lo que hizo y corríjalo, sin convertir el resultado en una nota sobre usted.",
+      "relatedStageNumber": 13,
+      "verifiedInSource": true,
+      "provenance": "book",
+      "verificationStatus": "supported"
+    },
+    {
+      "id": "qcap14",
+      "quote": "Como todas las empresas humanas, tiene sus limitaciones y sus desventajas. ¡No lo tome como un evangelio!",
+      "locationRef": "Cap. 23 · p. 304",
+      "pageNumber": 304,
+      "context": "Los autores hablan de su propio libro, después de decir que ningún método terapéutico tiene una respuesta final.",
+      "appliedMeaning": "Pruebe las ideas en su vida, conserve las que le sirvan y corrija las demás.",
+      "relatedStageNumber": 14,
       "verifiedInSource": true,
       "provenance": "book",
       "verificationStatus": "supported"
@@ -1329,7 +1963,7 @@
         "parentId": null,
         "category": "Núcleo",
         "summary": "Reeducación cognitiva, emotiva y conductual para minimizar la desdicha innecesaria y vivir con plenitud.",
-        "sourceRef": "Introducción y Caps. 1-13"
+        "sourceRef": "Introducción y Caps. 1-23"
       },
       {
         "id": "n1",
@@ -1387,12 +2021,12 @@
       },
       {
         "id": "n2b",
-        "label": "Superar el Pasado",
+        "label": "Superar el Pasado (CI 8)",
         "level": 2,
         "parentId": "n2",
         "category": "Aplicación",
         "summary": "Cambiar las filosofías presentes remanentes importa más que excavar recuerdos infantiles.",
-        "sourceRef": "Cap. 7 · pp. 83-95"
+        "sourceRef": "Caps. 7 y 17 · pp. 83-95 y 233-243"
       },
       {
         "id": "n2c",
@@ -1465,6 +2099,78 @@
         "category": "Aplicación",
         "summary": "Cambiar lo modificable, aceptar con elegancia lo inevitable y evitar el doble trastorno.",
         "sourceRef": "Cap. 13 · pp. 179-190"
+      },
+      {
+        "id": "n5",
+        "label": "5. Emoción, Miedo y Evasión (CI 5 a 7)",
+        "level": 1,
+        "parentId": "root",
+        "category": "Pilar",
+        "summary": "Tres ideas que quitan margen de acción: creerse incapaz de cambiar lo que siente, obsesionarse con el peligro y evitar lo difícil.",
+        "sourceRef": "Caps. 14-16"
+      },
+      {
+        "id": "n5a",
+        "label": "CI 5: Sin control emocional",
+        "level": 2,
+        "parentId": "n5",
+        "category": "Aplicación",
+        "summary": "Creer que las presiones obligan a ser desdichado y que uno puede hacer poco con sus sentimientos.",
+        "sourceRef": "Cap. 14 · p. 197"
+      },
+      {
+        "id": "n5b",
+        "label": "CI 6: Obsesión con el peligro",
+        "level": 2,
+        "parentId": "n5",
+        "category": "Aplicación",
+        "summary": "Creer que ante algo temible hay que obsesionarse e intentar escapar de forma frenética.",
+        "sourceRef": "Cap. 15 · p. 205"
+      },
+      {
+        "id": "n5c",
+        "label": "CI 7: Evitar lo difícil",
+        "level": 2,
+        "parentId": "n5",
+        "category": "Aplicación",
+        "summary": "Creer que se pueden esquivar dificultades y responsabilidades y vivir satisfecho.",
+        "sourceRef": "Cap. 16 · p. 221"
+      },
+      {
+        "id": "n6",
+        "label": "6. Realidad, Acción y Práctica (CI 9 y 10)",
+        "level": 1,
+        "parentId": "root",
+        "category": "Pilar",
+        "summary": "Aceptar los hechos que no se pueden cambiar, comprometerse con actividades propias y practicar para trastornarse menos.",
+        "sourceRef": "Caps. 18-23"
+      },
+      {
+        "id": "n6a",
+        "label": "CI 9: Todo debería ser mejor",
+        "level": 2,
+        "parentId": "n6",
+        "category": "Aplicación",
+        "summary": "Creer que las personas y las cosas deberían ser mejores de lo que son.",
+        "sourceRef": "Cap. 18 · p. 245"
+      },
+      {
+        "id": "n6b",
+        "label": "CI 10: Felicidad por inercia",
+        "level": 2,
+        "parentId": "n6",
+        "category": "Aplicación",
+        "summary": "Creer que la mayor felicidad llega con la inactividad o el entretenimiento pasivo.",
+        "sourceRef": "Cap. 19 · p. 257"
+      },
+      {
+        "id": "n6c",
+        "label": "Herramientas y filosofía",
+        "level": 2,
+        "parentId": "n6",
+        "category": "Aplicación",
+        "summary": "Técnicas de pensamiento, emoción y conducta, y práctica continuada para ser menos trastornable.",
+        "sourceRef": "Caps. 20-23"
       }
     ],
     "crossLinks": [
@@ -1487,6 +2193,16 @@
         "from": "n2a",
         "to": "n1a",
         "label": "convierte el análisis ABC en hábito sostenido"
+      },
+      {
+        "from": "n6a",
+        "to": "n4b",
+        "label": "exigir otra realidad alimenta la frustración"
+      },
+      {
+        "from": "n5c",
+        "to": "n6b",
+        "label": "evitar refuerza la inercia"
       }
     ]
   },
@@ -1745,6 +2461,230 @@
           "cl8"
         ],
         "questionType": "case_application"
+      },
+      {
+        "id": "mc08-1",
+        "question": "Lucía evita viajar por carretera con un conductor que bebe antes de conducir. También evita dar su opinión en reuniones porque teme quedar mal. ¿Qué respuesta aplica mejor el capítulo 15?",
+        "options": [
+          "Practicar ambas situaciones varias veces, porque evitar lo que se teme siempre agranda la ansiedad.",
+          "Distraerse en los dos casos hasta que el miedo desaparezca y decidir después si vale la pena actuar.",
+          "No viajar con ese conductor y practicar sus intervenciones mientras discute lo que se dice sobre quedar mal.",
+          "Aceptar los dos riesgos con serenidad, porque preocuparse no cambia nada de lo que pueda ocurrir."
+        ],
+        "correctIndex": 2,
+        "difficulty": "base",
+        "explanation": "El primer miedo señala un peligro real, que conviene reducir. El segundo es un temor a la desaprobación: ahí se discute la creencia y se practica lo que se evita (págs. 216-218). Los autores proponen practicar lo que se teme «absurdamente», no lo que puede causar un daño.",
+        "sourceRef": "Cap. 15 · págs. 216-218",
+        "stageNumber": 8,
+        "questionType": "case_application"
+      },
+      {
+        "id": "mc08-2",
+        "question": "Tras una discusión, Andrés dice: «No puedo controlar lo que siento, soy así». Tiene el pulso acelerado y le cuesta pensar. ¿Qué lectura se ajusta mejor al capítulo 14?",
+        "options": [
+          "Ahora está muy alterado; cuando pueda, le conviene buscar qué se dijo y cuestionarlo.",
+          "Tiene razón: las emociones intensas dependen del carácter y solo queda esperar a que pasen.",
+          "Debería poder calmarse al instante, ya que las personas tienen un control completo de lo que sienten.",
+          "Necesita que la otra persona reconozca su error, porque ella es la causa directa de su malestar."
+        ],
+        "correctIndex": 0,
+        "difficulty": "intermedio",
+        "explanation": "Según los autores, esa frase normalmente describe una alteración temporal que no se puede dominar de inmediato. Al observar e interrumpir las creencias irracionales se puede recuperar el control (pág. 199), aunque nunca sea completo (pág. 197).",
+        "sourceRef": "Cap. 14 · págs. 197 y 199",
+        "stageNumber": 8,
+        "questionType": "case_application"
+      },
+      {
+        "id": "mc09-1",
+        "question": "Marta lleva meses aplazando un curso que ella misma eligió. Al no abrirlo siente alivio; por la noche duda de si será capaz. ¿Qué paso sigue mejor el capítulo 16?",
+        "options": [
+          "Esperar a sentirse motivada, porque empezar sin ganas suele agravar la inercia.",
+          "Estudiar cinco horas diarias desde mañana, para compensar los meses perdidos.",
+          "Fijar un mínimo diario, cumplirlo y darse después una pequeña recompensa.",
+          "Admitir que es perezosa por naturaleza y buscar una meta que no le cueste."
+        ],
+        "correctIndex": 2,
+        "difficulty": "base",
+        "explanation": "Los autores proponen un programa regular, submetas y recompensas después del esfuerzo (pág. 227). También advierten contra el exceso de disciplina (pág. 227), y Ellis duda de la «pereza natural» de Brian (pág. 228).",
+        "sourceRef": "Cap. 16 · pp. 226-228",
+        "stageNumber": 9,
+        "questionType": "case_application"
+      },
+      {
+        "id": "mc09-2",
+        "question": "Un gerente prepara a fondo sus reuniones, donde lo felicitan enseguida, pero no avanza en un plan a dos años. Dice que nació sin disciplina. Según el caso de Brian, ¿qué convendría revisar primero?",
+        "options": [
+          "Si trabaja bien cuando la recompensa es inmediata y se frena cuando tarda.",
+          "Si sus colegas lo felicitan demasiado, y conviene que dejen de hacerlo ya.",
+          "Si su carácter es incompatible con los proyectos largos y debe delegarlos.",
+          "Si el plan le interesa poco, puesto que lo que interesa nunca cuesta hacerlo."
+        ],
+        "correctIndex": 0,
+        "difficulty": "intermedio",
+        "explanation": "Ellis observa que Brian no tenía problema en disciplinarse cuando la recompensa era inmediata y sí cuando se demoraba (pág. 229). Es una hipótesis útil, no un diagnóstico: puede haber otros motivos.",
+        "sourceRef": "Cap. 16 · pp. 228-229",
+        "stageNumber": 9,
+        "questionType": "case_application"
+      },
+      {
+        "id": "mc10-1",
+        "question": "Luis se irrita cada vez que su jefa le da una instrucción razonable; le recuerda las órdenes de su padre. ¿Cómo describe el capítulo 17 lo que le ocurre?",
+        "options": [
+          "Una prueba de que su infancia fijó para siempre su trato con los superiores.",
+          "Una señal fiable de que su jefa es autoritaria y conviene enfrentarla pronto.",
+          "Una falta de carácter que se corrige olvidando por completo a su padre.",
+          "Una transferencia: traslada a su jefa sentimientos que tenía por su padre."
+        ],
+        "correctIndex": 3,
+        "difficulty": "base",
+        "explanation": "Los autores ponen un ejemplo muy parecido: rebelarse contra las órdenes del jefe porque recuerdan a las de unos padres despóticos (pág. 235). Reconocerlo permite responder a la situación de hoy.",
+        "sourceRef": "Cap. 17 · p. 235",
+        "stageNumber": 10,
+        "questionType": "conceptual_discrimination"
+      },
+      {
+        "id": "mc10-2",
+        "question": "Ana llevaba un mes sin gritar en las discusiones y ayer volvió a hacerlo. ¿Qué respuesta sigue lo que Harper le dice a Harold?",
+        "options": [
+          "Aceptar que su genio viene de la infancia y pedir a los demás que se adapten.",
+          "Buscar qué se dijo antes de gritar y usarlo para prevenir la próxima vez.",
+          "Restar importancia al grito, porque un desliz no afecta a nadie y se olvida.",
+          "Empezar de cero y reprocharse el fallo con dureza para que no se repita."
+        ],
+        "correctIndex": 1,
+        "difficulty": "intermedio",
+        "explanation": "Harper propone tratar la recaída como un desliz, buscar la creencia que la provocó y usarla para evitar la siguiente (pág. 240). Eso no quita la responsabilidad: conviene reconocer el daño y repararlo (síntesis del curso).",
+        "sourceRef": "Cap. 17 · p. 240",
+        "stageNumber": 10,
+        "questionType": "case_application"
+      },
+      {
+        "id": "mc11-1",
+        "question": "El padre de Elena, lúcido y sin presiones de nadie, gasta su dinero en algo que ella considera absurdo. Ya se lo dijo una vez. ¿Qué postura se acerca más al capítulo 18?",
+        "options": [
+          "Repetirle a diario que se equivoca, hasta que reconozca el error y lo corrija.",
+          "Seguir creyendo que es un error y aceptar que él puede decidir cometerlo.",
+          "Convencerse de que el gasto está bien, para dejar de sentirse molesta con él.",
+          "Alejarse de su padre, pues quien actúa mal no merece que se le tenga afecto."
+        ],
+        "correctIndex": 1,
+        "difficulty": "base",
+        "explanation": "Ellis no pide a Laura que apruebe el gasto: si está mal, está mal, pero su madre tiene derecho a equivocarse (págs. 249-250). Sería distinto si alguien se aprovechara del padre (síntesis del curso).",
+        "sourceRef": "Cap. 18 · pp. 248-250",
+        "stageNumber": 11,
+        "questionType": "case_application"
+      },
+      {
+        "id": "mc11-2",
+        "question": "Un compañero amenaza e insulta a Rosa con frecuencia. Ella ha leído que conviene «aceptar los hechos inexorables». ¿Qué uso de esa idea es adecuado?",
+        "options": [
+          "Tratarlo con más amabilidad hasta que el buen ejemplo consiga que cambie.",
+          "Pensar que solo es desagradable y seguir trabajando a su lado sin quejarse.",
+          "Reconocer que él actúa así y protegerse: documentarlo, denunciar, pedir ayuda.",
+          "Aceptar que tiene derecho a equivocarse y esperar a que él mismo lo advierta."
+        ],
+        "correctIndex": 2,
+        "difficulty": "avanzado",
+        "explanation": "Aceptar es partir de lo que ocurre, no soportarlo. El consejo de ser benévolo con quien actúa mal (pág. 254) no trata las amenazas ni el maltrato: ahí la protección va primero (síntesis del curso).",
+        "sourceRef": "Cap. 18 · p. 254",
+        "stageNumber": 11,
+        "questionType": "conceptual_discrimination"
+      },
+      {
+        "id": "mc12-1",
+        "question": "Raúl dice que pintar ya no le interesa. Lo dejó cuando empezó a temer que sus cuadros fueran malos; el resto de su vida lo disfruta. Según el capítulo 19, ¿qué le convendría?",
+        "options": [
+          "Volver a pintar unas cuantas veces y decidir después si le gusta o no.",
+          "Aceptar su desinterés, porque lo que se siente refleja lo que se quiere.",
+          "Esperar a que vuelva el entusiasmo, ya que forzarse un poco lo apagaría.",
+          "Pintar solo cuando tenga garantías de que el resultado será muy bueno."
+        ],
+        "correctIndex": 0,
+        "difficulty": "base",
+        "explanation": "Los autores dicen que el desinterés, en general, viene de evitar algo por temor al fracaso (pág. 258) y aconsejan probar un tiempo prudencial antes de concluir que no gusta (págs. 261-262).",
+        "sourceRef": "Cap. 19 · pp. 258 y 261-262",
+        "stageNumber": 12,
+        "questionType": "case_application"
+      },
+      {
+        "id": "mc12-2",
+        "question": "Desde hace un mes, Clara no disfruta de casi nada, duerme mal y le cuesta levantarse. Una amiga le dice que «venza la inercia». ¿Qué respuesta es más prudente?",
+        "options": [
+          "Inscribirse en varias actividades a la vez, para que la acción la reanime.",
+          "Descansar sin hacer nada hasta que las ganas vuelvan por sí solas un día.",
+          "Buscar el temor al fracaso que oculta, pues ahí nace siempre la apatía.",
+          "Consultar a un profesional, porque puede ser depresión y no simple inercia."
+        ],
+        "correctIndex": 3,
+        "difficulty": "intermedio",
+        "explanation": "El capítulo relaciona la apatía con el temor al fracaso «en general», no siempre (pág. 258), y no trata la depresión. Perder el interés por casi todo durante semanas merece una consulta (síntesis del curso).",
+        "sourceRef": "Cap. 19 · p. 258",
+        "stageNumber": 12,
+        "questionType": "conceptual_discrimination"
+      },
+      {
+        "id": "mc13-1",
+        "question": "Andrés practica la imaginación racional emotiva con una escena en la que un socio lo trata injustamente. ¿Cuál de estos cambios corresponde al método?",
+        "options": [
+          "Imagina que el socio tenía buenas razones, hasta que la escena deja de parecerle injusta.",
+          "Respira hondo y se relaja hasta que la ira baja, y da por terminado el ejercicio del día.",
+          "Mantiene la escena igual y se repite que desea un trato justo, pero no lo exige.",
+          "Decide de antemano que sentirá ira y la sostiene hasta que se agota por sí sola."
+        ],
+        "correctIndex": 2,
+        "difficulty": "intermedio",
+        "explanation": "La escena no se toca: lo que cambia es lo que uno se dice. Justificar al otro altera la escena y relajarse sin más deja intacta la creencia (págs. 290-291). Tampoco conviene fijar de antemano qué emoción malsana sentir (pág. 289).",
+        "sourceRef": "Cap. 21 · pp. 289-291",
+        "stageNumber": 13,
+        "questionType": "case_application"
+      },
+      {
+        "id": "mc13-2",
+        "question": "Paula quiere hacer el ejercicio de ataque a la vergüenza. ¿Qué opción respeta la condición del libro y la prudencia del curso?",
+        "options": [
+          "Pasear un domingo por el parque con un paraguas abierto aunque haga sol.",
+          "Contar en una reunión con clientes un error confidencial de su propia empresa.",
+          "Decir a un desconocido en la calle que acaba de salir de un hospital psiquiátrico.",
+          "Pedir dinero a varios vecinos con una historia falsa para ver cómo reaccionan."
+        ],
+        "correctIndex": 0,
+        "difficulty": "base",
+        "explanation": "El acto debe ser inocuo, sin molestar demasiado ni meterse en problemas (pág. 288). Las otras opciones arriesgan el empleo, refuerzan un estigma o engañan. La del hospital aparece en el libro, pero el curso la descarta.",
+        "sourceRef": "Cap. 21 · p. 288",
+        "stageNumber": 13,
+        "questionType": "case_application"
+      },
+      {
+        "id": "mc14-1",
+        "question": "Un amigo le dice: «El libro cita más de 250 estudios, así que leerlo cura la ansiedad». ¿Qué respuesta es fiel al capítulo 22?",
+        "options": [
+          "Es correcto, porque esos 250 estudios midieron a lectores de las ediciones anteriores del libro.",
+          "Son estudios de la terapia, y el capítulo no da cifras sobre lo que logra quien solo lee.",
+          "No es correcto, porque el capítulo solo aporta cartas de lectores y casos de los autores.",
+          "Es dudoso, porque los 250 estudios son de otras terapias y ninguno trata de la TREC."
+        ],
+        "correctIndex": 1,
+        "difficulty": "intermedio",
+        "explanation": "DiGiuseppe reunió más de 250 estudios de TREC; los que describe el capítulo la aplican a un grupo y lo comparan con otro. Los estudios de terapias afines son otros, alrededor de mil (pág. 300).",
+        "sourceRef": "Cap. 22 · p. 300",
+        "stageNumber": 14,
+        "questionType": "case_application"
+      },
+      {
+        "id": "mc14-2",
+        "question": "Tras meses de práctica, Lucía vuelve a angustiarse por una crítica de su jefa. ¿Qué lectura coincide con el capítulo 23?",
+        "options": [
+          "Su filosofía era falsa y le conviene buscar otra que le dé una respuesta definitiva.",
+          "Le faltó pensamiento positivo: debe repetirse que todo lo que sucede es para bien.",
+          "Ya no tiene remedio, porque quien recae una vez vuelve siempre al punto de partida.",
+          "Recaer era posible: puede retomar la práctica y corregir lo que no le sirvió."
+        ],
+        "correctIndex": 3,
+        "difficulty": "base",
+        "explanation": "El texto cuenta con volver a caer a veces y propone usar y corregir la filosofía ante cada adversidad (pág. 311). No hay respuesta final (pág. 304), y «todo lo que sucede es para bien» es su ejemplo de pensamiento positivo poco realista (pág. 305).",
+        "sourceRef": "Cap. 23 · pp. 304-305 y 311",
+        "stageNumber": 14,
+        "questionType": "case_application"
       }
     ],
     "practicalScenarios": [
@@ -1972,6 +2912,104 @@
         "claimIds": [
           "cl2"
         ]
+      },
+      {
+        "id": "fc08-1",
+        "front": "¿En qué se diferencian el temor racional y la ansiedad, según el capítulo 15?",
+        "back": "El temor racional es una preocupación saludable por la seguridad ante un peligro real. La ansiedad, en este libro, es un temor exagerado o innecesario. El primero pide protegerse; la segunda, revisar lo que uno se dice y practicar.",
+        "sourceRef": "Cap. 15 · págs. 205 y 216-217",
+        "stageNumber": 8
+      },
+      {
+        "id": "fc08-2",
+        "front": "¿Qué dice la creencia irracional 5 y qué responden los autores?",
+        "back": "Dice que uno debe ser desdichado ante las dificultades y que apenas puede cambiar sus sentimientos alterados. Responden que tiene mucha capacidad para cambiarlos, pero no un control completo.",
+        "sourceRef": "Cap. 14 · págs. 197-198",
+        "stageNumber": 8
+      },
+      {
+        "id": "fc09-1",
+        "front": "¿Por qué la salida fácil suele salir cara, según el capítulo 16?",
+        "back": "Alivia al decidir, pero después incomoda. En la mayoría de los casos lleva a actividades menos gratificantes y a confiar menos en las propias capacidades.",
+        "sourceRef": "Cap. 16 · pp. 221 y 226",
+        "stageNumber": 9
+      },
+      {
+        "id": "fc09-2",
+        "front": "¿Qué dos extremos sabotean los objetivos?",
+        "back": "Seguir las reglas con rigidez y rebelarse contra ellas. El exceso de disciplina puede dañar tanto como la falta de un autocontrol saludable.",
+        "sourceRef": "Cap. 16 · p. 227",
+        "stageNumber": 9
+      },
+      {
+        "id": "fc10-1",
+        "front": "¿Qué dice la creencia irracional núm. 8 y qué responden los autores?",
+        "back": "Dice que lo que influyó fuertemente en su vida ha de seguir determinándola. Responden que influye a veces, pero no tiene por qué ser decisivo.",
+        "sourceRef": "Cap. 17 · pp. 233 y 236",
+        "stageNumber": 10
+      },
+      {
+        "id": "fc10-2",
+        "front": "¿Qué es la transferencia?",
+        "back": "Trasladar de forma inadecuada a personas de hoy los sentimientos que se tenían por personas del pasado.",
+        "sourceRef": "Cap. 17 · p. 235",
+        "stageNumber": 10
+      },
+      {
+        "id": "fc11-1",
+        "front": "¿Qué significa aceptar un hecho inexorable en esta etapa?",
+        "back": "Partir de que es así, aunque disguste, para decidir qué hacer. No es aprobarlo, rendirse ni soportar maltrato.",
+        "sourceRef": "Cap. 18 · pp. 245-255, con síntesis del curso",
+        "stageNumber": 11
+      },
+      {
+        "id": "fc11-2",
+        "front": "Si no existe la solución perfecta, ¿qué proponen los autores?",
+        "back": "Comparar alternativas razonables, probar una sabiendo que puede fallar y dejar abierta la revisión.",
+        "sourceRef": "Cap. 18 · p. 255",
+        "stageNumber": 11
+      },
+      {
+        "id": "fc12-1",
+        "front": "¿Cuáles son las tres formas principales de absorción vital?",
+        "back": "Amar (absorberse en otras personas), crear (en las cosas) y filosofar (en las ideas).",
+        "sourceRef": "Cap. 19 · p. 258",
+        "stageNumber": 12
+      },
+      {
+        "id": "fc12-2",
+        "front": "¿Cómo se obtiene la confianza en el logro?",
+        "back": "Con hechos: haciendo la actividad y comprobando que uno puede desempeñarse bien. La inactividad por temor al fracaso la bloquea.",
+        "sourceRef": "Cap. 19 · pp. 259-260",
+        "stageNumber": 12
+      },
+      {
+        "id": "fc13-1",
+        "front": "¿Qué dos juicios contiene la vergüenza y cuál busca eliminar el ejercicio?",
+        "back": "Uno sobre la acción y otro sobre usted como persona total. El ejercicio busca eliminar el segundo y permite seguir juzgando el acto.",
+        "sourceRef": "Cap. 21 · p. 288",
+        "stageNumber": 13
+      },
+      {
+        "id": "fc13-2",
+        "front": "¿Por qué puede no bastar con saber que una idea racional es cierta?",
+        "back": "Según la teoría de la TREC, solemos creerla ligeramente y creer con fuerza en la exigencia. Por eso propone discutirla y repetirla con energía.",
+        "sourceRef": "Cap. 21 · p. 294",
+        "stageNumber": 13
+      },
+      {
+        "id": "fc14-1",
+        "front": "¿Qué estudios cita el capítulo 22 y de qué son?",
+        "back": "Más de 250 de TREC, reunidos por Raymond DiGiuseppe, y alrededor de mil estudios clínicos más sobre otras terapias cognitivo-conductuales. También admite que mucha evidencia sigue siendo anecdótica.",
+        "sourceRef": "Cap. 22 · p. 300",
+        "stageNumber": 14
+      },
+      {
+        "id": "fc14-2",
+        "front": "¿Qué significa ser «menos trastornable»?",
+        "back": "Alterarse rara vez en el futuro, recuperarse antes tras una recaída y recaer menos. No significa quedar libre de trastornos.",
+        "sourceRef": "Cap. 23 · pp. 303-304 y 311",
+        "stageNumber": 14
       }
     ]
   },
@@ -2025,5 +3063,7 @@
         "verificationMetric": "Documento de 1 página con su «creencia irracional prioritaria», su antídoto racional personal y 1 revisión semanal agendada en su calendario."
       }
     ]
-  }
+  },
+  "version": "2",
+  "updatedAt": "2026-12-23T13:13:52Z"
 }
