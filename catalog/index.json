@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T04:52:22Z",
+  "updatedAt": "2026-12-24T04:54:53Z",
   "courses": [
+    {
+      "id": "dones-imperfeccion",
+      "file": "libros/dones-imperfeccion/curso_final.json",
+      "title": "Los dones de la imperfección",
+      "author": "Brené Brown",
+      "category": "Psicología",
+      "version": "1",
+      "updatedAt": "2026-12-24T04:54:53Z",
+      "sourceFormat": "pdf"
+    },
     {
       "id": "primeros-90-dias",
       "file": "libros/primeros-90-dias/curso_final.json",
