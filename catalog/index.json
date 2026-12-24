@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T04:54:53Z",
+  "updatedAt": "2026-12-24T05:03:05Z",
   "courses": [
+    {
+      "id": "lider-resonante",
+      "file": "libros/lider-resonante/curso_final.json",
+      "title": "El líder resonante crea más",
+      "author": "Daniel Goleman, Richard Boyatzis y Annie McKee",
+      "category": "Liderazgo",
+      "version": "1",
+      "updatedAt": "2026-12-24T05:03:05Z",
+      "sourceFormat": "pdf"
+    },
     {
       "id": "dones-imperfeccion",
       "file": "libros/dones-imperfeccion/curso_final.json",
