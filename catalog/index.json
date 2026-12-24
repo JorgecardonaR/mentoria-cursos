@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T05:03:05Z",
+  "updatedAt": "2026-12-24T05:49:43Z",
   "courses": [
+    {
+      "id": "course_los-primeros-90-dias-muestra-del-libro_1e9jcq",
+      "file": "libros/primeros-90-dias/curso_final.json",
+      "title": "Los primeros 90 días",
+      "author": "Michael D. Watkins",
+      "category": "Liderazgo",
+      "version": "2",
+      "updatedAt": "2026-12-24T05:49:43Z",
+      "sourceFormat": "pdf"
+    },
     {
       "id": "lider-resonante",
       "file": "libros/lider-resonante/curso_final.json",
@@ -20,16 +30,6 @@
       "category": "Psicología",
       "version": "1",
       "updatedAt": "2026-12-24T04:54:53Z",
-      "sourceFormat": "pdf"
-    },
-    {
-      "id": "primeros-90-dias",
-      "file": "libros/primeros-90-dias/curso_final.json",
-      "title": "Los primeros 90 días (muestra del libro)",
-      "author": "Michael D. Watkins",
-      "category": "Liderazgo",
-      "version": "1",
-      "updatedAt": "2026-12-24T04:52:22Z",
       "sourceFormat": "pdf"
     },
     {
