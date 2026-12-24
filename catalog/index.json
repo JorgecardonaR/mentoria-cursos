@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T13:13:52Z",
+  "updatedAt": "2026-12-24T04:52:22Z",
   "courses": [
+    {
+      "id": "primeros-90-dias",
+      "file": "libros/primeros-90-dias/curso_final.json",
+      "title": "Los primeros 90 días (muestra del libro)",
+      "author": "Michael D. Watkins",
+      "category": "Liderazgo",
+      "version": "1",
+      "updatedAt": "2026-12-24T04:52:22Z",
+      "sourceFormat": "pdf"
+    },
     {
       "id": "albertellis",
       "file": "libros/Albertellis/curso_final.json",
